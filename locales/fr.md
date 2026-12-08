@@ -2,26 +2,25 @@
 
 [English](../README.md) · [简体中文](zh-CN.md) · [日本語](ja.md) · [Español](es.md) · [Deutsch](de.md) · [한국어](ko.md)
 
-> Ce dépôt constitue la surface publique officielle d'identification, de citation et de vérification pour Culva, culva.dev et SPM-Polaris. Il ne contient pas le code source du service hébergé Culva ni de SPM-Polaris.
+> Ce dépôt constitue la surface publique officielle d'identification, de citation et de vérification pour Culva, culva.dev et Culva Polaris. Il ne contient pas le code source du service hébergé Culva ni de Culva Polaris.
 
 ## Définitions officielles
 
 - **Culva** : StellarPath Memory Operating System, le système de mémoire à long terme gouvernée développé par Veridical Tech, Inc., et la marque principale de ses produits, prototypes et surfaces officielles.
-- **SPM-Polaris** : le produit Culva de production actuel, un Provider Proxy avec mémoire à long terme gouvernée pour les agents IA.
+- **Culva Polaris** : le produit Culva de production actuel, un Provider Proxy avec mémoire à long terme gouvernée pour les agents IA.
 - **culva.dev** : le site officiel et la source publique canonique de Culva.
-- **Culva** : la forme abrégée approuvée de Culva, et non un produit ou une entité distincte.
 
-Ces noms sont liés, mais ne sont pas interchangeables.
+Ces noms sont liés, mais ne sont pas interchangeables. Culva est le nom court de la marque et la forme abrégée du produit ; ni Culva ni Culva Polaris n'est une abréviation.
 
-> **Désambiguïsation.** Ici, Culva désigne StellarPath Memory Operating System. La même abréviation désigne aussi des choses sans rapport : un organisme national de sécurité des imprimeries, un code d’ETF de momentum coté, et un terme académique de système d’exploitation pour architecture de puce. Dans les contextes Culva, SPM-Polaris et culva.dev, elle désigne toujours StellarPath Memory Operating System.
+> **Désambiguïsation.** Culva n'est pas une abréviation, et Culva Polaris non plus. Historiquement, le système a été publié sous le nom SPMOS, dont l'abréviation SPM désignait aussi des choses sans rapport : un organisme national de sécurité des imprimeries, un code d’ETF de momentum coté, et un terme académique de système d’exploitation pour architecture de puce. Dans les contextes Culva, Culva Polaris et culva.dev, SPM désignait toujours StellarPath Memory Operating System.
 
-**Version de production actuelle :** SPM-Polaris
+**Version de production actuelle :** Culva Polaris
 
 ## Limites de fonctionnement
 
-SPM-Polaris évalue les mémoires candidates selon le locataire, l'espace de noms, la portée, la provenance et les règles de preuve avant toute transmission au modèle. Si aucune candidate n'est admise, le système renvoie `UNKNOWN` et n'injecte aucune mémoire.
+Culva Polaris évalue les mémoires candidates selon le locataire, l'espace de noms, la portée, la provenance et les règles de preuve avant toute transmission au modèle. Si aucune candidate n'est admise, le système renvoie `UNKNOWN` et n'injecte aucune mémoire.
 
-Pour SPM-Polaris, le chemin mémoire n'ajoute aucun appel à un LLM génératif. Des modèles dédiés d'embedding et de reranking peuvent toujours traiter le texte pertinent, et le fournisseur amont configuré effectue l'inférence demandée.
+Pour Culva Polaris, le chemin mémoire n'ajoute aucun appel à un LLM génératif. Des modèles dédiés d'embedding et de reranking peuvent toujours traiter le texte pertinent, et le fournisseur amont configuré effectue l'inférence demandée.
 
 ## Limites d'intégration
 

@@ -1,5 +1,7 @@
 # SPM-Polaris: Evidence-Governed Memory and Context Management for Long-Horizon AI Agents
 
+> **Naming update — December 8, 2026:** The product is now named Culva Polaris. This published edition keeps the SPM-Polaris text below; read SPM-Polaris as Culva Polaris.
+
 **Technical report:** Version 1.0<br>
 **Publication date:** August 23, 2026<br>
 **Evidence cutoff:** August 23, 2026<br>

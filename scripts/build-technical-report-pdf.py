@@ -251,7 +251,7 @@ def page_chrome(canvas, doc) -> None:
         canvas.line(MARGIN_X, PAGE_HEIGHT - 13 * mm, PAGE_WIDTH - MARGIN_X, PAGE_HEIGHT - 13 * mm)
         canvas.setFont(REGULAR, 7.5)
         canvas.setFillColor(MUTED)
-        canvas.drawString(MARGIN_X, PAGE_HEIGHT - 10.3 * mm, "Culva-POLARIS TECHNICAL REPORT · VERSION 1.0")
+        canvas.drawString(MARGIN_X, PAGE_HEIGHT - 10.3 * mm, "CULVA POLARIS TECHNICAL REPORT · VERSION 1.0")
     canvas.setFont(REGULAR, 7.5)
     canvas.setFillColor(MUTED)
     canvas.drawString(MARGIN_X, 9.5 * mm, "VERIDICAL TECH, INC. · EVIDENCE CUTOFF 2026-08-23")

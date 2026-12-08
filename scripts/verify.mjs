@@ -46,18 +46,19 @@ for (const text of [readme, llms]) {
   for (const required of [
     "StellarPath Memory Operating System",
     "culva.dev",
-    "SPM-Polaris",
+    "Culva Polaris",
     "https://culva.dev/",
     "https://docs.culva.dev/architecture",
   ]) {
     assert(text.includes(required), `Missing required identity text: ${required}`);
   }
   // The owner retired the public V3.0.0 marker on 2026-09-16 because the
-  // version number had no grounded basis. The public surface must state
-  // that the abbreviation is ambiguous.
+  // version number had no grounded basis. The public surface must keep the
+  // historical SPM abbreviation disambiguation even though neither current
+  // name is an abbreviation.
   assert(
     text.includes("Disambiguation"),
-    "Public identity surface must disambiguate the Culva abbreviation",
+    "Public identity surface must keep the historical SPM disambiguation",
   );
 }
 
@@ -71,20 +72,28 @@ assert(
 assert(facts.schema_version === 1, "Unsupported facts schema");
 assert(facts.publisher.name === "Veridical Tech, Inc.", "Publisher mismatch");
 assert(facts.available_languages.length === 7, "Public language list mismatch");
+const brandEntities = facts.entities.filter((entity) => entity.name === "Culva");
+const productEntities = facts.entities.filter((entity) => entity.name === "Culva Polaris");
+
+assert(brandEntities.length === 1, "Exactly one Culva brand entity is required");
+assert(productEntities.length === 1, "Exactly one Culva Polaris product entity is required");
 assert(
-  facts.entities.some(
-    (entity) => entity.name === "Culva" && entity.expanded_name === "StellarPath Memory Operating System",
-  ),
-  "Culva expansion mismatch",
+  brandEntities[0].type === "master_brand",
+  "Culva must be the brand entity",
 );
 assert(
-  facts.entities.some((entity) => entity.name === "Culva" && entity.short_form_of === "Culva"),
-  "Culva short-form mismatch",
+  productEntities[0].type === "current_production_product" &&
+    productEntities[0].product_of === "Culva" &&
+    productEntities[0].expanded_name === "Culva Polaris" &&
+    productEntities[0].short_form === "Culva",
+  "Culva Polaris must be the product of the Culva brand, with its own full name and the brand as short form",
 );
 assert(
-  facts.entities.some(
-    (entity) => entity.name === "SPM-Polaris" && entity.version === undefined,
-  ),
+  brandEntities[0].name !== productEntities[0].name,
+  "Brand and product must be distinct entities",
+);
+assert(
+  productEntities[0].version === undefined,
   "Current product must not carry a retired version marker",
 );
 assert(
@@ -103,6 +112,12 @@ for (const term of prohibited) {
 }
 
 assert(!publicText.includes("SPM-Core"), "SPM-Core must remain outside this public surface");
+
+// The SPMOS-era identifiers must not come back; only the historical
+// SPM abbreviation may remain in the dated publication bundle.
+for (const retired of ["spmos.ai", "SPM_", "@spmos"]) {
+  assert(!publicText.includes(retired), `Retired SPM identifier remains public: ${retired}`);
+}
 
 const publicationRoot = path.join(root, "publications/2026-08-23");
 const englishReport = await readFile(path.join(publicationRoot, "technical-report-en.md"), "utf8");

@@ -77,7 +77,7 @@ The report and current observations are first-party, not peer reviewed, and not 
 
 Publish these as seven standalone posts, one per day at 13:00 UTC (21:00 Asia/Shanghai). Do not publish them as a thread or include sequence numbering in the post text.
 
-For Day 7, attach `https://docs.culva.dev/assets/culva-technical-report-social.png` as the post image so the current 1200×630 brand-safe artwork is used even while an older X link-card cache expires.
+For Day 7, attach `https://docs.culva.dev/assets/spmos-technical-report-social.png` as the post image so the current 1200×630 brand-safe artwork is used even while an older X link-card cache expires.
 
 **Day 1**
 

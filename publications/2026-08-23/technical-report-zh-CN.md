@@ -1,5 +1,7 @@
 # SPM-Polaris：面向长时程 AI Agent 的证据治理记忆与上下文管理
 
+> **命名更新 —— 2026 年 12 月 8 日：** 产品现已更名为 Culva Polaris。本发布版保留下文 SPM-Polaris 原文；下文中的 SPM-Polaris 即 Culva Polaris。
+
 **技术报告：** Version 1.0<br>
 **发布日期：** 2026-08-23<br>
 **证据截止：** 2026-08-23<br>

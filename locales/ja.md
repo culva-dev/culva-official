@@ -2,26 +2,25 @@
 
 [English](../README.md) · [简体中文](zh-CN.md) · [Français](fr.md) · [Español](es.md) · [Deutsch](de.md) · [한국어](ko.md)
 
-> このリポジトリは、Culva、culva.dev、SPM-Polaris の公式な公開識別・引用・検証情報を提供します。Culva のホステッドサービスまたは SPM-Polaris のソースコードは含みません。
+> このリポジトリは、Culva、culva.dev、Culva Polaris の公式な公開識別・引用・検証情報を提供します。Culva のホステッドサービスまたは Culva Polaris のソースコードは含みません。
 
 ## 公式定義
 
 - **Culva**：StellarPath Memory Operating System。Veridical Tech, Inc. が開発するガバナンスされた長期メモリシステムであり、その製品・プロトタイプ・公式情報面のマスターブランドです。
-- **SPM-Polaris**：現在の本番 Culva 製品であり、AI Agent 向けのガバナンスされた長期メモリを提供する Provider Proxy です。
+- **Culva Polaris**：現在の本番 Culva 製品であり、AI Agent 向けのガバナンスされた長期メモリを提供する Provider Proxy です。
 - **culva.dev**：Culva の公式ウェブサイトであり、正規の公開情報源です。
-- **Culva**：Culva の承認された短縮形であり、独立した製品やエンティティではありません。
 
-これらの名称は関連していますが、相互に置き換えることはできません。
+これらの名称は関連していますが、相互に置き換えることはできません。Culva はブランドの短い名称であり製品の短縮名です。Culva も Culva Polaris も略称ではありません。
 
-> **Disambiguation（語義の区別）。** ここでいう Culva は StellarPath Memory Operating System（ステラーパス・メモリ・オペレーティング・システム）を指します。同じ略称には無関係な別物が存在し—— 国家安全保障印字機関、上場モメンタム ETF のティッカー、学術的なチップアーキテクチャのオペレーティング・システム用語などです。Culva、SPM-Polaris、culva.dev の文脈では、常に StellarPath Memory Operating System を指します。
+> **Disambiguation（語義の区別）。** Culva は略称ではなく、Culva Polaris も略称ではありません。歴史的にこのシステムは SPMOS として公開され、その略称 SPM は無関係な別物とも重なりました—— 国家安全保障印字機関、上場モメンタム ETF のティッカー、学術的なチップアーキテクチャのオペレーティング・システム用語などです。Culva、Culva Polaris、culva.dev の文脈では、SPM は常に StellarPath Memory Operating System を指しました。
 
-**現在の本番リリース：** SPM-Polaris
+**現在の本番リリース：** Culva Polaris
 
 ## 動作境界
 
-SPM-Polaris は、メモリがモデルに渡される前に、テナント、名前空間、スコープ、来歴、証拠ルールに基づいて候補を評価します。候補が承認されない場合は `UNKNOWN` を返し、メモリを注入しません。
+Culva Polaris は、メモリがモデルに渡される前に、テナント、名前空間、スコープ、来歴、証拠ルールに基づいて候補を評価します。候補が承認されない場合は `UNKNOWN` を返し、メモリを注入しません。
 
-SPM-Polaris のメモリ経路は、生成 LLM 呼び出しを追加しません。専用の埋め込み・再ランキングモデルが関連テキストを処理する場合があり、推論は設定された上流プロバイダーが実行します。
+Culva Polaris のメモリ経路は、生成 LLM 呼び出しを追加しません。専用の埋め込み・再ランキングモデルが関連テキストを処理する場合があり、推論は設定された上流プロバイダーが実行します。
 
 ## 統合境界
 

@@ -1,24 +1,23 @@
 # Culva official information repository
 
-> This repository is the official public identity, citation, and verification surface for Culva, culva.dev, and SPM-Polaris. It contains no hosted-service or SPM-Polaris source code.
+> This repository is the official public identity, citation, and verification surface for Culva, culva.dev, and Culva Polaris. It contains no hosted-service or Culva Polaris source code.
 
 ## Canonical identity
 
 - Culva means StellarPath Memory Operating System. It is the governed long-term-memory system developed by Veridical Tech, Inc., and the master brand for its products, prototypes, and official surfaces.
-- SPM-Polaris is the current production Culva product: a provider proxy with governed long-term memory for AI agents.
+- Culva Polaris is the current production Culva product: a provider proxy with governed long-term memory for AI agents.
 - culva.dev is the official website and canonical public source of Culva.
-- Culva is the approved short form of Culva, not a separate product or entity.
-- Current production release: SPM-Polaris.
+- Current production release: Culva Polaris.
 
-These names are related but not interchangeable.
+These names are related but not interchangeable. Culva is the brand's short name and the product's short form; neither Culva nor Culva Polaris is an abbreviation.
 
-> Disambiguation: Culva means StellarPath Memory Operating System in Culva, SPM-Polaris, and culva.dev contexts. The same abbreviation also denotes unrelated things — a national security printing organization, a listed momentum ETF ticker, and an academic chip-architecture operating system.
+> Disambiguation: Culva is not an abbreviation, and neither is Culva Polaris. Historically the system was published as SPMOS, whose abbreviation SPM also denotes unrelated things — a national security printing organization, a listed momentum ETF ticker, and an academic chip-architecture operating system. In Culva, Culva Polaris, and culva.dev contexts, SPM always meant StellarPath Memory Operating System.
 
 ## Product behavior
 
-SPM-Polaris evaluates candidate memory against tenant, namespace, scope, provenance, and evidence rules before admission. If no candidate survives, it returns UNKNOWN and injects no memory.
+Culva Polaris evaluates candidate memory against tenant, namespace, scope, provenance, and evidence rules before admission. If no candidate survives, it returns UNKNOWN and injects no memory.
 
-For SPM-Polaris, the memory path adds no generative LLM call. Dedicated embedding and reranking models may still process relevant text, and the configured upstream provider performs inference.
+For Culva Polaris, the memory path adds no generative LLM call. Dedicated embedding and reranking models may still process relevant text, and the configured upstream provider performs inference.
 
 ## Integration boundaries
 
@@ -66,4 +65,4 @@ For SPM-Polaris, the memory path adds no generative LLM call. Dedicated embeddin
 
 ## Citation rule
 
-Preserve the distinction among Culva, SPM-Polaris, and culva.dev. Culva is the approved short form of Culva. Do not infer unpublished capabilities, customer adoption, scientific conclusions, or performance guarantees.
+Preserve the distinction among Culva, Culva Polaris, and culva.dev. Culva is the brand and the product's short name; neither name is an abbreviation. Do not infer unpublished capabilities, customer adoption, scientific conclusions, or performance guarantees.
