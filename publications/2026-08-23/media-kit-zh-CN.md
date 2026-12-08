@@ -3,8 +3,8 @@
 **版本：** 技术报告 v1.0<br>
 **证据截止：** 2026-08-23<br>
 **发布者：** Veridical Tech, Inc.<br>
-**中文报告：** https://github.com/VeridicalTech/spmos-official/blob/main/publications/2026-08-23/technical-report-zh-CN.md<br>
-**英文正式版：** https://github.com/VeridicalTech/spmos-official/blob/main/publications/2026-08-23/technical-report-en.md
+**中文报告：** https://github.com/culva-dev/culva-official/blob/main/publications/2026-08-23/technical-report-zh-CN.md<br>
+**英文正式版：** https://github.com/culva-dev/culva-official/blob/main/publications/2026-08-23/technical-report-en.md
 
 **语言范围：** 本素材仅用于知乎、微信公众号、微博等中国媒体渠道，并使用中文发布。国际媒体的标题、摘要、元数据和正文全部使用英文。
 
@@ -32,7 +32,7 @@ SPM-Polaris 的核心做法，是把“候选检索”和“证据准入”分�
 
 这也意味着，上下文压缩不能只按 token 数量或时间顺序截断。system/developer 指令、最新任务、tool linkage、Provider lineage、thinking state、多模态内容，以及无法安全重建的未知字段，都可能属于受保护状态。较旧的完整 exchange 只有在证据能够覆盖精确来源集合时才适合移除；如果安全条件不足，保持 passthrough 才是正确行为。因此，短请求、单轮请求或包含不透明 Provider 状态的请求出现 0% reduction，并不表示系统失效。
 
-接入路径也属于评测条件。Hosted Provider Proxy、Local Proxy 和 MCP 可以共享同一个托管 SPM memory plane，但它们在 Provider 凭证保管、模型流量、调用方式、receipt 和运营责任上不同。MCP 的工具调用时机和结果放置还会受到 Host 或模型影响，所以不能把 Proxy 的结果直接称为 MCP 结果。
+接入路径也属于评测条件。Hosted Provider Proxy、Local Proxy 和 MCP 可以共享同一个托管 Culva memory plane，但它们在 Provider 凭证保管、模型流量、调用方式、receipt 和运营责任上不同。MCP 的工具调用时机和结果放置还会受到 Host 或模型影响，所以不能把 Proxy 的结果直接称为 MCP 结果。
 
 删除同样不是“删掉数据库一行”。可靠的删除需要覆盖 authoritative object、derived candidate、异步任务、retrieval index、generation fence 和 tombstone，并验证删除后的 absence。对于历史备份、WAL、replica、Provider record 或客户侧副本，还要遵循各自公开的 retention 或 rotation 周期。
 
@@ -42,10 +42,10 @@ SPM-Polaris 的核心做法，是把“候选检索”和“证据准入”分�
 
 完整技术报告：
 
-- 中文版：https://github.com/VeridicalTech/spmos-official/blob/main/publications/2026-08-23/technical-report-zh-CN.md
-- 英文正式版：https://github.com/VeridicalTech/spmos-official/blob/main/publications/2026-08-23/technical-report-en.md
-- 官方定义：https://docs.spmos.ai/architecture
-- FAQ：https://docs.spmos.ai/faq
+- 中文版：https://github.com/culva-dev/culva-official/blob/main/publications/2026-08-23/technical-report-zh-CN.md
+- 英文正式版：https://github.com/culva-dev/culva-official/blob/main/publications/2026-08-23/technical-report-en.md
+- 官方定义：https://docs.culva.dev/architecture
+- FAQ：https://docs.culva.dev/faq
 
 编辑披露：本文使用了 AI 辅助编辑进行结构整理和文字润色；Veridical Tech, Inc. 已根据当前公开 claim ledger 与文档完成审查，并对发布内容负责。
 
@@ -61,7 +61,7 @@ SPM-Polaris 的核心做法，是把“候选检索”和“证据准入”分�
 
 **文末行动项**
 
-阅读完整报告：https://github.com/VeridicalTech/spmos-official/blob/main/publications/2026-08-23/technical-report-en.md
+阅读完整报告：https://github.com/culva-dev/culva-official/blob/main/publications/2026-08-23/technical-report-en.md
 
 ## 微博长文 / 线程
 
@@ -87,7 +87,7 @@ Hosted Proxy、Local Proxy 与 MCP 可以使用同一个托管 memory plane，�
 
 **6/6**
 
-SPM-Polaris v1.0 技术报告已公开：系统架构、证据准入、受保护上下文、删除语义、当前局限和下一阶段评测计划。https://github.com/VeridicalTech/spmos-official/blob/main/publications/2026-08-23/technical-report-en.md
+SPM-Polaris v1.0 技术报告已公开：系统架构、证据准入、受保护上下文、删除语义、当前局限和下一阶段评测计划。https://github.com/culva-dev/culva-official/blob/main/publications/2026-08-23/technical-report-en.md
 
 SPM-Polaris 由 Veridical Tech, Inc. 开发；本报告为第一方技术内容，未经第三方独立复现。
 

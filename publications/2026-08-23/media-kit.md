@@ -3,7 +3,7 @@
 **Release:** Technical report v1.0<br>
 **Evidence cutoff:** 2026-08-23<br>
 **Publisher:** Veridical Tech, Inc.<br>
-**Canonical report:** https://github.com/VeridicalTech/spmos-official/blob/main/publications/2026-08-23/technical-report-en.md<br>
+**Canonical report:** https://github.com/culva-dev/culva-official/blob/main/publications/2026-08-23/technical-report-en.md<br>
 **Disclosure:** All posts must identify Veridical Tech as the developer of SPM-Polaris and the evidence as first-party.
 
 **Language scope:** Use this kit only for international channels, and publish every title, description, metadata field, and post in English. Chinese-market copy is maintained separately in [`media-kit-zh-CN.md`](media-kit-zh-CN.md).
@@ -12,25 +12,25 @@
 
 ### X biography
 
-Governed long-term memory for AI agents. Evidence-gated recall, protected context compilation, and auditable request receipts. Official: SPMOS.ai
+Governed long-term memory for AI agents. Evidence-gated recall, protected context compilation, and auditable request receipts. Official: culva.dev
 
 ### Reddit profile description
 
-Official SPMOS.ai account. SPM (StellarPath Memory Operating System) is the product family; SPM-Polaris is the current provider proxy with governed long-term memory for AI agents.
+Official culva.dev account. Culva (StellarPath Memory Operating System) is the product family; SPM-Polaris is the current provider proxy with governed long-term memory for AI agents.
 
 ### YouTube channel description
 
-SPM is StellarPath Memory Operating System, the governed long-term memory product family for AI agents developed by Veridical Tech, Inc. SPM-Polaris is the current production provider proxy. We publish first-party architecture, integration, evidence, benchmark-boundary, and release information.
+Culva is StellarPath Memory Operating System, the governed long-term memory product family for AI agents developed by Veridical Tech, Inc. SPM-Polaris is the current production provider proxy. We publish first-party architecture, integration, evidence, benchmark-boundary, and release information.
 
-Official website: https://spmos.ai/
+Official website: https://culva.dev/
 
-Technical documentation: https://docs.spmos.ai/
+Technical documentation: https://docs.culva.dev/
 
-Technical report: https://github.com/VeridicalTech/spmos-official/blob/main/publications/2026-08-23/technical-report-en.md
+Technical report: https://github.com/culva-dev/culva-official/blob/main/publications/2026-08-23/technical-report-en.md
 
 ### Hugging Face organization summary
 
-Governed long-term memory for AI agents. Evidence-gated recall, protected context compilation, and auditable request receipts. Official: SPMOS.ai
+Governed long-term memory for AI agents. Evidence-gated recall, protected context compilation, and auditable request receipts. Official: culva.dev
 
 ## GitHub release — English
 
@@ -46,30 +46,30 @@ The first-party technical report describes evidence admission, protected context
 
 - Publication date and evidence cutoff: August 23, 2026
 - Author and publisher: Veridical Tech, Inc.
-- Canonical web edition: https://github.com/VeridicalTech/spmos-official/blob/main/publications/2026-08-23/technical-report-en.md
-- Versioned source bundle: https://github.com/VeridicalTech/spmos-official/tree/technical-report-v1.0/publications/2026-08-23
+- Canonical web edition: https://github.com/culva-dev/culva-official/blob/main/publications/2026-08-23/technical-report-en.md
+- Versioned source bundle: https://github.com/culva-dev/culva-official/tree/technical-report-v1.0/publications/2026-08-23
 - Status: not peer reviewed or independently evaluated
 
 The attached PDF is the English international edition. A Chinese-language source edition is maintained in the versioned source bundle for Chinese media channels.
 
 ## Hugging Face organization card — English
 
-# SPMOS — StellarPath Memory Operating System
+# Culva — StellarPath Memory Operating System
 
-This is the official Hugging Face organization for **SPMOS** (StellarPath Memory Operating System), the governed long-term-memory system developed by **Veridical Tech, Inc.**
+This is the official Hugging Face organization for **Culva** (StellarPath Memory Operating System), the governed long-term-memory system developed by **Veridical Tech, Inc.**
 
-**SPMOS.ai** is the official website and canonical public source. **SPM-Polaris** is the current production product: a provider proxy with governed long-term memory for AI agents. Here SPMOS means StellarPath Memory Operating System; the same abbreviation also denotes unrelated things — a national security printing organization, a listed momentum ETF ticker, and an academic chip-architecture operating system.
+**culva.dev** is the official website and canonical public source. **SPM-Polaris** is the current production product: a provider proxy with governed long-term memory for AI agents. Here Culva means StellarPath Memory Operating System; the same abbreviation also denotes unrelated things — a national security printing organization, a listed momentum ETF ticker, and an academic chip-architecture operating system.
 
-SPM-Polaris separates candidate retrieval from evidence admission, protects provider-native state during context reduction, and can refuse unsupported memory. Hosted Provider Proxy, Local Proxy, and MCP use the hosted SPMOS memory plane but have different credential, traffic, invocation, receipt, and operating boundaries.
+SPM-Polaris separates candidate retrieval from evidence admission, protects provider-native state during context reduction, and can refuse unsupported memory. Hosted Provider Proxy, Local Proxy, and MCP use the hosted Culva memory plane but have different credential, traffic, invocation, receipt, and operating boundaries.
 
 ## Technical report
 
 Read *SPM-Polaris: Evidence-Governed Memory and Context Management for Long-Horizon AI Agents*, Version 1.0:
 
-- Canonical report: https://github.com/VeridicalTech/spmos-official/blob/main/publications/2026-08-23/technical-report-en.md
-- Versioned sources, frozen 2026-08-23 edition: https://github.com/VeridicalTech/spmos-official/tree/technical-report-v1.0/publications/2026-08-23
-- Official definitions: https://docs.spmos.ai/architecture
-- FAQ: https://docs.spmos.ai/faq
+- Canonical report: https://github.com/culva-dev/culva-official/blob/main/publications/2026-08-23/technical-report-en.md
+- Versioned sources, frozen 2026-08-23 edition: https://github.com/culva-dev/culva-official/tree/technical-report-v1.0/publications/2026-08-23
+- Official definitions: https://docs.culva.dev/architecture
+- FAQ: https://docs.culva.dev/faq
 
 The report and current observations are first-party, not peer reviewed, and not independently reproduced. They are not an SLA, compliance certification, or universal performance guarantee.
 
@@ -77,7 +77,7 @@ The report and current observations are first-party, not peer reviewed, and not 
 
 Publish these as seven standalone posts, one per day at 13:00 UTC (21:00 Asia/Shanghai). Do not publish them as a thread or include sequence numbering in the post text.
 
-For Day 7, attach `https://docs.spmos.ai/assets/spmos-technical-report-social.png` as the post image so the current 1200×630 brand-safe artwork is used even while an older X link-card cache expires.
+For Day 7, attach `https://docs.culva.dev/assets/culva-technical-report-social.png` as the post image so the current 1200×630 brand-safe artwork is used even while an older X link-card cache expires.
 
 **Day 1**
 
@@ -93,7 +93,7 @@ Context reduction is a state-integrity problem. System/developer instructions, t
 
 **Day 4**
 
-Hosted Proxy, Local Proxy, and MCP share the hosted SPM memory plane but not the same boundary. They differ in credential custody, model traffic, automatic invocation, receipts, and operating responsibility. Integration path belongs in every benchmark.
+Hosted Proxy, Local Proxy, and MCP share the hosted Culva memory plane but not the same boundary. They differ in credential custody, model traffic, automatic invocation, receipts, and operating responsibility. Integration path belongs in every benchmark.
 
 **Day 5**
 
@@ -105,7 +105,7 @@ Current limits matter: no current public production-near accuracy anchor, no p99
 
 **Day 7**
 
-Our technical report describes evidence admission, protected context compilation, credential boundaries, deletion, current observations, and the evaluation work still needed. First-party report by Veridical Tech, Inc.: https://github.com/VeridicalTech/spmos-official/blob/main/publications/2026-08-23/technical-report-en.md?utm_source=x
+Our technical report describes evidence admission, protected context compilation, credential boundaries, deletion, current observations, and the evaluation work still needed. First-party report by Veridical Tech, Inc.: https://github.com/culva-dev/culva-official/blob/main/publications/2026-08-23/technical-report-en.md?utm_source=x
 
 ## Reddit profile post
 
@@ -133,7 +133,7 @@ The integration path is part of the treatment. Hosted Proxy is inline, Local Pro
 
 One bounded production observation involved an eligible Hosted Provider Proxy request with 66,265 original input tokens, 365 forwarded tokens, and 279 recalled tokens. It is one case—not an average, SLA, or universal savings guarantee. We currently do not publish a production-near accuracy anchor, p99, sustained-soak result, or Proxy/MCP equivalence claim.
 
-The full technical report and its limitations are here: https://github.com/VeridicalTech/spmos-official/blob/main/publications/2026-08-23/technical-report-en.md
+The full technical report and its limitations are here: https://github.com/culva-dev/culva-official/blob/main/publications/2026-08-23/technical-report-en.md
 
 Questions we would value feedback on:
 
@@ -149,7 +149,7 @@ Long context is not the same as long-term memory.
 
 Our new SPM-Polaris technical report explains how evidence admission, protected context compilation, Hosted Proxy, Local Proxy, MCP, request receipts, and deletion fit together—and clearly separates current first-party observations from claims we are not yet ready to make.
 
-Read the report: https://github.com/VeridicalTech/spmos-official/blob/main/publications/2026-08-23/technical-report-en.md
+Read the report: https://github.com/culva-dev/culva-official/blob/main/publications/2026-08-23/technical-report-en.md
 
 SPM-Polaris is developed by Veridical Tech, Inc. This is a first-party technical report, not an independent certification.
 
@@ -164,9 +164,9 @@ SPM-Polaris is developed by Veridical Tech, Inc. This is a first-party technical
 - Language: English
 - Publisher: Veridical Tech, Inc.
 - Keywords: agent memory; LLM memory; long-term memory; context management; evidence provenance; Model Context Protocol; provider proxy; auditable memory; verifiable deletion
-- Related identifiers: https://spmos.ai/ ; https://github.com/VeridicalTech/spmos-official/blob/main/publications/2026-08-23/technical-report-en.md ; https://github.com/VeridicalTech/spmos-official
+- Related identifiers: https://culva.dev/ ; https://github.com/culva-dev/culva-official/blob/main/publications/2026-08-23/technical-report-en.md ; https://github.com/culva-dev/culva-official
 - Rights: Copyright © 2026 Veridical Tech, Inc. All rights reserved. Public reading and citation are permitted; redistribution or derivative publication requires permission.
-- Conflict disclosure: Veridical Tech, Inc. develops SPM and SPM-Polaris and has a direct product interest in the report. Results are first-party and not independently reproduced.
+- Conflict disclosure: Veridical Tech, Inc. develops Culva and SPM-Polaris and has a direct product interest in the report. Results are first-party and not independently reproduced.
 - Editorial disclosure: AI-assisted editorial review was used; Veridical Tech, Inc. reviewed and accepts responsibility for the published content.
 
 ## Prohibited publication routes for this release

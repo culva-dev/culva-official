@@ -1,8 +1,8 @@
 {
-  "name": "spmos-official-information",
+  "name": "culva-official-information",
   "version": "1.0.0",
   "private": true,
-  "description": "Verification tools for the SPMOS official public information repository.",
+  "description": "Verification tools for the Culva official public information repository.",
   "scripts": {
     "verify": "node scripts/verify.mjs"
   }

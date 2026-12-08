@@ -45,10 +45,10 @@ function assert(condition, message) {
 for (const text of [readme, llms]) {
   for (const required of [
     "StellarPath Memory Operating System",
-    "SPMOS.ai",
+    "culva.dev",
     "SPM-Polaris",
-    "https://spmos.ai/",
-    "https://docs.spmos.ai/architecture",
+    "https://culva.dev/",
+    "https://docs.culva.dev/architecture",
   ]) {
     assert(text.includes(required), `Missing required identity text: ${required}`);
   }
@@ -57,7 +57,7 @@ for (const text of [readme, llms]) {
   // that the abbreviation is ambiguous.
   assert(
     text.includes("Disambiguation"),
-    "Public identity surface must disambiguate the SPMOS abbreviation",
+    "Public identity surface must disambiguate the Culva abbreviation",
   );
 }
 
@@ -73,13 +73,13 @@ assert(facts.publisher.name === "Veridical Tech, Inc.", "Publisher mismatch");
 assert(facts.available_languages.length === 7, "Public language list mismatch");
 assert(
   facts.entities.some(
-    (entity) => entity.name === "SPMOS" && entity.expanded_name === "StellarPath Memory Operating System",
+    (entity) => entity.name === "Culva" && entity.expanded_name === "StellarPath Memory Operating System",
   ),
-  "SPMOS expansion mismatch",
+  "Culva expansion mismatch",
 );
 assert(
-  facts.entities.some((entity) => entity.name === "SPM" && entity.short_form_of === "SPMOS"),
-  "SPM short-form mismatch",
+  facts.entities.some((entity) => entity.name === "Culva" && entity.short_form_of === "Culva"),
+  "Culva short-form mismatch",
 );
 assert(
   facts.entities.some(
@@ -88,8 +88,8 @@ assert(
   "Current product must not carry a retired version marker",
 );
 assert(
-  facts.disambiguation?.term === "SPMOS" && facts.disambiguation?.expansion === "StellarPath Memory Operating System",
-  "Facts file must carry the SPMOS disambiguation record",
+  facts.disambiguation?.term === "Culva" && facts.disambiguation?.expansion === "StellarPath Memory Operating System",
+  "Facts file must carry the Culva disambiguation record",
 );
 
 const prohibited = [
@@ -125,7 +125,7 @@ assert(
   "English report must disclose first-party review status",
 );
 assert(citation.includes('name: "Veridical Tech, Inc."'), "Citation publisher is missing");
-assert(citation.includes('url: "https://github.com/VeridicalTech/spmos-official/blob/main/publications/2026-08-23/technical-report-en.md"'), "Citation canonical URL is missing");
+assert(citation.includes('url: "https://github.com/culva-dev/culva-official/blob/main/publications/2026-08-23/technical-report-en.md"'), "Citation canonical URL is missing");
 
 const withdrawnNumericPatterns = [
   /99\.7\s*%/i,

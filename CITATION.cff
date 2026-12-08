@@ -8,8 +8,8 @@ authors:
   - name: "Veridical Tech, Inc."
 publisher:
   name: "Veridical Tech, Inc."
-url: "https://github.com/VeridicalTech/spmos-official/blob/main/publications/2026-08-23/technical-report-en.md"
-repository-code: "https://github.com/VeridicalTech/spmos-official"
+url: "https://github.com/culva-dev/culva-official/blob/main/publications/2026-08-23/technical-report-en.md"
+repository-code: "https://github.com/culva-dev/culva-official"
 abstract: >-
   A first-party technical report describing SPM-Polaris evidence
   admission, protected context compilation, integration boundaries,

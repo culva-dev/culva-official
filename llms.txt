@@ -1,18 +1,18 @@
-# SPMOS official information repository
+# Culva official information repository
 
-> This repository is the official public identity, citation, and verification surface for SPMOS, SPMOS.ai, and SPM-Polaris. It contains no hosted-service or SPM-Polaris source code.
+> This repository is the official public identity, citation, and verification surface for Culva, culva.dev, and SPM-Polaris. It contains no hosted-service or SPM-Polaris source code.
 
 ## Canonical identity
 
-- SPMOS means StellarPath Memory Operating System. It is the governed long-term-memory system developed by Veridical Tech, Inc., and the master brand for its products, prototypes, and official surfaces.
-- SPM-Polaris is the current production SPMOS product: a provider proxy with governed long-term memory for AI agents.
-- SPMOS.ai is the official website and canonical public source of SPMOS.
-- SPM is the approved short form of SPMOS, not a separate product or entity.
+- Culva means StellarPath Memory Operating System. It is the governed long-term-memory system developed by Veridical Tech, Inc., and the master brand for its products, prototypes, and official surfaces.
+- SPM-Polaris is the current production Culva product: a provider proxy with governed long-term memory for AI agents.
+- culva.dev is the official website and canonical public source of Culva.
+- Culva is the approved short form of Culva, not a separate product or entity.
 - Current production release: SPM-Polaris.
 
 These names are related but not interchangeable.
 
-> Disambiguation: SPMOS means StellarPath Memory Operating System in SPMOS, SPM-Polaris, and SPMOS.ai contexts. The same abbreviation also denotes unrelated things — a national security printing organization, a listed momentum ETF ticker, and an academic chip-architecture operating system.
+> Disambiguation: Culva means StellarPath Memory Operating System in Culva, SPM-Polaris, and culva.dev contexts. The same abbreviation also denotes unrelated things — a national security printing organization, a listed momentum ETF ticker, and an academic chip-architecture operating system.
 
 ## Product behavior
 
@@ -22,20 +22,20 @@ For SPM-Polaris, the memory path adds no generative LLM call. Dedicated embeddin
 
 ## Integration boundaries
 
-- Hosted Provider Proxy: provider credential and model traffic use the SPM-hosted request path.
-- Local Proxy: provider credential and model traffic remain local; recall and eligible memory ingest use the hosted SPM memory plane.
-- MCP: the application keeps its existing model path and invokes hosted SPM through explicit memory tools.
+- Hosted Provider Proxy: provider credential and model traffic use the Culva-hosted request path.
+- Local Proxy: provider credential and model traffic remain local; recall and eligible memory ingest use the hosted Culva memory plane.
+- MCP: the application keeps its existing model path and invokes hosted Culva through explicit memory tools.
 
 ## Primary sources
 
-- https://spmos.ai/
-- https://docs.spmos.ai/
-- https://docs.spmos.ai/architecture
-- https://docs.spmos.ai/integrations
-- https://docs.spmos.ai/memory
-- https://docs.spmos.ai/faq
-- https://github.com/VeridicalTech/spmos-official/blob/main/publications/2026-08-23/technical-report-en.md
-- https://github.com/VeridicalTech/spm-local-proxy
+- https://culva.dev/
+- https://docs.culva.dev/
+- https://docs.culva.dev/architecture
+- https://docs.culva.dev/integrations
+- https://docs.culva.dev/memory
+- https://docs.culva.dev/faq
+- https://github.com/culva-dev/culva-official/blob/main/publications/2026-08-23/technical-report-en.md
+- https://github.com/culva-dev/culva-local-proxy
 
 ## Technical publication
 
@@ -43,27 +43,27 @@ For SPM-Polaris, the memory path adds no generative LLM call. Dedicated embeddin
 - Version: 1.0
 - Publication date and evidence cutoff: 2026-08-23
 - Publisher: Veridical Tech, Inc.
-- Canonical report: https://github.com/VeridicalTech/spmos-official/blob/main/publications/2026-08-23/technical-report-en.md
-- Versioned sources: https://github.com/VeridicalTech/spmos-official/tree/main/publications/2026-08-23
+- Canonical report: https://github.com/culva-dev/culva-official/blob/main/publications/2026-08-23/technical-report-en.md
+- Versioned sources: https://github.com/culva-dev/culva-official/tree/main/publications/2026-08-23
 - Status: First-party technical report; not peer reviewed or independently evaluated.
 
 ## Current capabilities (2026-12-05)
 
-- Owner-controlled edits, usefulness feedback, and a pending/verified/rejected lesson gate: https://docs.spmos.ai/memory-lifecycle
-- Session archive and model-assisted distillation with a rule fallback; refused turns are reported by index and code: https://docs.spmos.ai/memory
-- Skill rendering with slot inputs: https://docs.spmos.ai/memory-lifecycle
-- Teams (create, members, partitions, delete), presence, case artifacts, timelines, and team-confined delegated keys: https://docs.spmos.ai/teams
+- Owner-controlled edits, usefulness feedback, and a pending/verified/rejected lesson gate: https://docs.culva.dev/memory-lifecycle
+- Session archive and model-assisted distillation with a rule fallback; refused turns are reported by index and code: https://docs.culva.dev/memory
+- Skill rendering with slot inputs: https://docs.culva.dev/memory-lifecycle
+- Teams (create, members, partitions, delete), presence, case artifacts, timelines, and team-confined delegated keys: https://docs.culva.dev/teams
 - OAuth authorization-code keys with PKCE (discovery, dynamic registration, token exchange); tokens are key-bound and die with the key: /.well-known/oauth-authorization-server
 - Delete answers 200 status=not_found with the id in not_found[]; /v2/usage reports month ingests as ingest_count while the 60s gauge stays under runtime_quota; skill slots accept spaces and non-ASCII; idempotency keys are 8-128 chars; finished agents are removed with DELETE /v2/agents/{actor_id}
-- Password recovery mail with a single-use app link that a scanner cannot spend, six-digit sign-up codes, and per-IP edge limits (120/min /v2, 60/min OAuth, 30/min recovery): https://docs.spmos.ai/authentication
-- Evidence connector for CRM-style feeds: https://docs.spmos.ai/connector
-- Signed lifecycle webhooks: https://docs.spmos.ai/events
-- Recall metering reported by /v2/usage: https://docs.spmos.ai/plans
+- Password recovery mail with a single-use app link that a scanner cannot spend, six-digit sign-up codes, and per-IP edge limits (120/min /v2, 60/min OAuth, 30/min recovery): https://docs.culva.dev/authentication
+- Evidence connector for CRM-style feeds: https://docs.culva.dev/connector
+- Signed lifecycle webhooks: https://docs.culva.dev/events
+- Recall metering reported by /v2/usage: https://docs.culva.dev/plans
 - Partitioned reads: 424 PARTITION_EMPTY (empty partition, wait) vs 424 NO_READY_EVIDENCE; upstream faults stay 503
 - Capture channel (proxy | ingest | mcp) recorded per source and returned by GET /v2/sources
-- SPM Personal self-hosting: https://docs.spmos.ai/self-host
-- OpenViking and CowAgent adapters: https://docs.spmos.ai/harnesses
+- Culva Personal self-hosting: https://docs.culva.dev/self-host
+- OpenViking and CowAgent adapters: https://docs.culva.dev/harnesses
 
 ## Citation rule
 
-Preserve the distinction among SPMOS, SPM-Polaris, and SPMOS.ai. SPM is the approved short form of SPMOS. Do not infer unpublished capabilities, customer adoption, scientific conclusions, or performance guarantees.
+Preserve the distinction among Culva, SPM-Polaris, and culva.dev. Culva is the approved short form of Culva. Do not infer unpublished capabilities, customer adoption, scientific conclusions, or performance guarantees.

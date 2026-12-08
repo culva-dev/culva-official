@@ -1,19 +1,19 @@
-# SPMOS 公式情報
+# Culva 公式情報
 
 [English](../README.md) · [简体中文](zh-CN.md) · [Français](fr.md) · [Español](es.md) · [Deutsch](de.md) · [한국어](ko.md)
 
-> このリポジトリは、SPMOS、SPMOS.ai、SPM-Polaris の公式な公開識別・引用・検証情報を提供します。SPM のホステッドサービスまたは SPM-Polaris のソースコードは含みません。
+> このリポジトリは、Culva、culva.dev、SPM-Polaris の公式な公開識別・引用・検証情報を提供します。Culva のホステッドサービスまたは SPM-Polaris のソースコードは含みません。
 
 ## 公式定義
 
-- **SPMOS**：StellarPath Memory Operating System。Veridical Tech, Inc. が開発するガバナンスされた長期メモリシステムであり、その製品・プロトタイプ・公式情報面のマスターブランドです。
-- **SPM-Polaris**：現在の本番 SPMOS 製品であり、AI Agent 向けのガバナンスされた長期メモリを提供する Provider Proxy です。
-- **SPMOS.ai**：SPMOS の公式ウェブサイトであり、正規の公開情報源です。
-- **SPM**：SPMOS の承認された短縮形であり、独立した製品やエンティティではありません。
+- **Culva**：StellarPath Memory Operating System。Veridical Tech, Inc. が開発するガバナンスされた長期メモリシステムであり、その製品・プロトタイプ・公式情報面のマスターブランドです。
+- **SPM-Polaris**：現在の本番 Culva 製品であり、AI Agent 向けのガバナンスされた長期メモリを提供する Provider Proxy です。
+- **culva.dev**：Culva の公式ウェブサイトであり、正規の公開情報源です。
+- **Culva**：Culva の承認された短縮形であり、独立した製品やエンティティではありません。
 
 これらの名称は関連していますが、相互に置き換えることはできません。
 
-> **Disambiguation（語義の区別）。** ここでいう SPMOS は StellarPath Memory Operating System（ステラーパス・メモリ・オペレーティング・システム）を指します。同じ略称には無関係な別物が存在し—— 国家安全保障印字機関、上場モメンタム ETF のティッカー、学術的なチップアーキテクチャのオペレーティング・システム用語などです。SPMOS、SPM-Polaris、SPMOS.ai の文脈では、常に StellarPath Memory Operating System を指します。
+> **Disambiguation（語義の区別）。** ここでいう Culva は StellarPath Memory Operating System（ステラーパス・メモリ・オペレーティング・システム）を指します。同じ略称には無関係な別物が存在し—— 国家安全保障印字機関、上場モメンタム ETF のティッカー、学術的なチップアーキテクチャのオペレーティング・システム用語などです。Culva、SPM-Polaris、culva.dev の文脈では、常に StellarPath Memory Operating System を指します。
 
 **現在の本番リリース：** SPM-Polaris
 
@@ -25,30 +25,30 @@ SPM-Polaris のメモリ経路は、生成 LLM 呼び出しを追加しません
 
 ## 統合境界
 
-- **Hosted Provider Proxy**：プロバイダー認証情報とモデル通信は SPM のホステッド要求経路を使用します。
-- **Local Proxy**：プロバイダー認証情報とモデル通信はローカルに保持され、対象となるクエリまたはメモリ内容はホステッド SPM メモリプレーンを使用します。
-- **MCP**：アプリケーションは既存のモデル経路を維持し、明示的なメモリツールでホステッド SPM を呼び出します。
+- **Hosted Provider Proxy**：プロバイダー認証情報とモデル通信は Culva のホステッド要求経路を使用します。
+- **Local Proxy**：プロバイダー認証情報とモデル通信はローカルに保持され、対象となるクエリまたはメモリ内容はホステッド Culva メモリプレーンを使用します。
+- **MCP**：アプリケーションは既存のモデル経路を維持し、明示的なメモリツールでホステッド Culva を呼び出します。
 
-Local Proxy は、オフラインまたはセルフホスト版の SPM メモリプレーンではありません。
+Local Proxy は、オフラインまたはセルフホスト版の Culva メモリプレーンではありません。
 
 ## 現行の能力（2026-12-05）
 
 保存、想起、読み取り、削除に加えて、現行バージョンでは次の機能も提供しています。
 
-- **所有者による管理。** ソースをその場で改訂し、旧テキストをバージョンとして保持します。有用性のフィードバックを記録し、経験を保留中、検証済み、却下済みの間で遷移させます。https://docs.spmos.ai/memory-lifecycle を参照してください。
-- **セッション。** セッションを要約とターンの組み合わせとしてアーカイブし、その後、保留中の経験へ蒸留します。抽出モデルが設定されている場合はそれを優先し、失敗時はルールにフォールバックします。拒否されたターンはインデックスとコードで報告されます。https://docs.spmos.ai/memory を参照してください。
+- **所有者による管理。** ソースをその場で改訂し、旧テキストをバージョンとして保持します。有用性のフィードバックを記録し、経験を保留中、検証済み、却下済みの間で遷移させます。https://docs.culva.dev/memory-lifecycle を参照してください。
+- **セッション。** セッションを要約とターンの組み合わせとしてアーカイブし、その後、保留中の経験へ蒸留します。抽出モデルが設定されている場合はそれを優先し、失敗時はルールにフォールバックします。拒否されたターンはインデックスとコードで報告されます。https://docs.culva.dev/memory を参照してください。
 - **スキル。** スキルの起草、公開、非推奨化を行い、スロット入力を使って POST /v2/skills/{id}/apply でレンダリングします。
-- **チームと引き継ぎ。** チームの記録、オンライン・ハートビート、案件の成果物、タイムラインを扱います。メンバーの身元制約によりチームキーを制限し、キーはチームのパーティションにのみ使用できます。https://docs.spmos.ai/teams を参照してください。 DELETE /v2/teams/{id} でチームレコードを削除します。
+- **チームと引き継ぎ。** チームの記録、オンライン・ハートビート、案件の成果物、タイムラインを扱います。メンバーの身元制約によりチームキーを制限し、キーはチームのパーティションにのみ使用できます。https://docs.culva.dev/teams を参照してください。 DELETE /v2/teams/{id} でチームレコードを削除します。
 - **OAuth キー。** API キーを保存できないクライアント向けの PKCE 付き認可コードフローです。/.well-known/oauth-authorization-server で検出し、/oauth/register で登録し、貼り付けたキーをスコープ付きトークンと交換します。トークンはそのキーに紐づき、キーの失効で直ちに無効になります。
 - **パスワード復旧とエッジ制限。** POST /v2/auth/recovery はアプリへの使い捨てリンクを送り、ページは確認後にトークンを消費するため、受信トレイのスキャナでは無効になりません。サインアップ確認は 6 桁のコードを使います。認証前に IP 単位の制限があります（/v2 毎分 120、OAuth 毎分 60、復旧 毎分 30、超過時は 429 と Retry-After）。
 - **削除と使用量の意味。** 存在しない・削除済みの id は 200 と status=not_found、not_found[] に id を返します。/v2/usage の ingest_count は当月の受理取り込み数で、60 秒ゲージは runtime_quota に残ります。スロットは空白と非 ASCII を許容し、冪等キーは 8〜128 文字、終了した agent は DELETE /v2/agents/{actor_id} で削除します。
 - **委任キー。** より狭い範囲で再利用できるキーです。スコープのサブセット、単一パーティション、TTL、最大深度3層を指定します。
-- **証拠コネクター。** CRM 型データソースを観察記録と署名付き証拠パッケージにマッピングし、タスクの完了証明として証拠パッケージを使用します。https://docs.spmos.ai/connector を参照してください。
-- **ライフサイクル webhook。** 署名付きイベントを6種類、安定したイベント ID、再生、少なくとも1回の配信を提供します。https://docs.spmos.ai/events を参照してください。
+- **証拠コネクター。** CRM 型データソースを観察記録と署名付き証拠パッケージにマッピングし、タスクの完了証明として証拠パッケージを使用します。https://docs.culva.dev/connector を参照してください。
+- **ライフサイクル webhook。** 署名付きイベントを6種類、安定したイベント ID、再生、少なくとも1回の配信を提供します。https://docs.culva.dev/events を参照してください。
 - **想起の計量。** テナント単位かつ日次でカウントします。無料プランは上限に達すると停止し、有料プランは超過分を累積し、/v2/usage で報告します。
 - **パーティション読み取り。** パーティションが存在して空の場合は 424 PARTITION_EMPTY（取り込み待ち）、準備できた証拠がない場合は 424 NO_READY_EVIDENCE を返します。上流障害は 503 のままです。
 - **取り込み経路。** 各ソースは取り込んだ経路（proxy、ingest、mcp）を記録し、GET /v2/sources が返します。コーパスと異なる言語の質問は言い換え、元の表現を追加候補として残します。採用可否は従来どおり語彙の下限で決まります。
-- **セルフホストとアダプター。** SPM Personal はコントロールプレーンを必要とせず、OpenViking と CowAgent は参照アダプターを提供します。https://docs.spmos.ai/self-host と https://docs.spmos.ai/harnesses を参照してください。
+- **セルフホストとアダプター。** Culva Personal はコントロールプレーンを必要とせず、OpenViking と CowAgent は参照アダプターを提供します。https://docs.culva.dev/self-host と https://docs.culva.dev/harnesses を参照してください。
 
 ## 一般的な検索表現
 
@@ -61,10 +61,10 @@ Local Proxy は、オフラインまたはセルフホスト版の SPM メモリ
 
 ## 公式情報源
 
-- 公式サイト：https://spmos.ai/
-- 公式定義：https://docs.spmos.ai/architecture
-- 技術文書：https://docs.spmos.ai/
-- 日本語ガイド：https://spmos.ai/ja/ai-memory
-- Local Proxy：https://github.com/VeridicalTech/spm-local-proxy
+- 公式サイト：https://culva.dev/
+- 公式定義：https://docs.culva.dev/architecture
+- 技術文書：https://docs.culva.dev/
+- 日本語ガイド：https://culva.dev/ja/ai-memory
+- Local Proxy：https://github.com/culva-dev/culva-local-proxy
 
-SPM は **Veridical Tech, Inc.** によって開発されています。
+Culva は **Veridical Tech, Inc.** によって開発されています。

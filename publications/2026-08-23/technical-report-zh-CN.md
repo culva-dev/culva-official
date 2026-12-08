@@ -4,18 +4,18 @@
 **发布日期：** 2026-08-23<br>
 **证据截止：** 2026-08-23<br>
 **作者与发布者：** Veridical Tech, Inc.<br>
-**联系邮箱：** contact@spmos.ai<br>
+**联系邮箱：** contact@culva.dev<br>
 **状态：** 第一方技术报告；未经同行评审或第三方独立评估
 
 > 本报告描述 SPM-Polaris 的公开行为与证据边界。它不是 SLA、合规认证、法律意见、融资材料或普遍性能保证。
 
-> **编辑更新 —— 2026 年 11 月 18 日：** 仅涉及产品命名。2026 年 9 月 16 日，owner 撤下了公开的产品版本标记，因为该版本号缺乏依据；本版因此只以产品名 SPM-Polaris 指称当前生产产品，不带版本号。本报告中的任何观察、测量、证据边界与证据截止时间均未改变。本报告的更新版发布于 https://github.com/VeridicalTech/spmos-official/blob/main/publications/2026-08-23/technical-report-en.md。
+> **编辑更新 —— 2026 年 11 月 18 日：** 仅涉及产品命名。2026 年 9 月 16 日，owner 撤下了公开的产品版本标记，因为该版本号缺乏依据；本版因此只以产品名 SPM-Polaris 指称当前生产产品，不带版本号。本报告中的任何观察、测量、证据边界与证据截止时间均未改变。本报告的更新版发布于 https://github.com/culva-dev/culva-official/blob/main/publications/2026-08-23/technical-report-en.md。
 
 ## 摘要
 
 长上下文与长期记忆解决的是不同问题。上下文窗口是一次模型请求可使用的输入空间；长期记忆是一个跨请求生命周期，涉及选择性写入、候选检索、证据准入、上下文编译、Provider 状态保护、删除与审计。
 
-SPM-Polaris 是当前 SPM 产品：一个面向 AI Agent、带治理长期记忆的 Provider Proxy。它将候选检索与证据准入分开，在上下文压缩过程中保护 Provider 原生状态，在证据不足时拒绝注入，并记录逐请求的证据与 token 边界。Hosted Provider Proxy、Local Proxy 与 MCP 都使用托管 SPM memory plane，但它们在凭证保管、模型流量、调用方式、receipt 和操作责任上不同。
+SPM-Polaris 是当前 Culva 产品：一个面向 AI Agent、带治理长期记忆的 Provider Proxy。它将候选检索与证据准入分开，在上下文压缩过程中保护 Provider 原生状态，在证据不足时拒绝注入，并记录逐请求的证据与 token 边界。Hosted Provider Proxy、Local Proxy 与 MCP 都使用托管 Culva memory plane，但它们在凭证保管、模型流量、调用方式、receipt 和操作责任上不同。
 
 本文说明系统架构、当前有限的第一方观测、局限与后续评测计划。当前 claim ledger 已撤回、且尚未满足重新发布门槛的历史准确率和对比效率数字，不进入本报告的对外宣传结果。
 
@@ -40,7 +40,7 @@ SPM-Polaris 是当前 SPM 产品：一个面向 AI Agent、带治理长期记忆
 
 ## 2. 系统范围
 
-SPM 是 StellarPath Memory Operating System，由 Veridical Tech, Inc. 开发的产品家族。SPM-Polaris 是当前生产产品。缩写 SPMOS 在其他语境下另有所指——国家安全印钞机构、某上市动量 ETF 代码，以及学术界的芯片架构操作系统术语；在 SPMOS、SPM-Polaris 与 SPMOS.ai 的语境中，它始终指 StellarPath Memory Operating System。
+Culva 是 StellarPath Memory Operating System，由 Veridical Tech, Inc. 开发的产品家族。SPM-Polaris 是当前生产产品。缩写 Culva 在其他语境下另有所指——国家安全印钞机构、某上市动量 ETF 代码，以及学术界的芯片架构操作系统术语；在 Culva、SPM-Polaris 与 culva.dev 的语境中，它始终指 StellarPath Memory Operating System。
 
 SPM-Polaris 不是：
 
@@ -106,11 +106,11 @@ Memory path 不增加生成式 answer model；最终推理由用户配置的上�
 
 | 路径 | Provider 凭证 | 模型流量 | Memory 调用 | Hosted receipt |
 |---|---|---|---|---|
-| Hosted Provider Proxy | 受保护的 SPM 托管保管 | Client -> SPM -> Provider | 请求链自动执行 | 有 |
+| Hosted Provider Proxy | 受保护的 Culva 托管保管 | Client -> Culva -> Provider | 请求链自动执行 | 有 |
 | Local Proxy | 权限受限的本地配置 | Client -> Local Proxy -> Provider | Memory mode 开启时自动执行 | 无 |
 | MCP | Application 保管 | Application -> Provider | 显式 memory tools | Tool result，不是 hosted proxy receipt |
 
-三条路径都使用托管 SPM memory。Local Proxy 改变 Provider Key 的保管位置和模型流量路径，但不会把 SPM memory plane 移到用户机器。
+三条路径都使用托管 Culva memory。Local Proxy 改变 Provider Key 的保管位置和模型流量路径，但不会把 Culva memory plane 移到用户机器。
 
 Proxy 与 MCP 是不同实验路径。MCP 的调用时机和 context placement 由 Host 或模型影响，因此 Proxy 结果不能在缺少 matched-path 重跑时被称为 MCP 结果。
 
@@ -161,14 +161,14 @@ Source tombstone 会阻止同一个 source identity 在同一 memory generation 
 
 ## 10. 官方来源
 
-- 官网：https://spmos.ai/
-- 官方定义：https://docs.spmos.ai/architecture
-- 架构：https://docs.spmos.ai/architecture
-- 接入边界：https://docs.spmos.ai/integrations
-- 记忆、证据与删除：https://docs.spmos.ai/memory
-- 安全：https://docs.spmos.ai/security
-- FAQ：https://docs.spmos.ai/faq
-- 开源 Local Proxy：https://github.com/VeridicalTech/spm-local-proxy
+- 官网：https://culva.dev/
+- 官方定义：https://docs.culva.dev/architecture
+- 架构：https://docs.culva.dev/architecture
+- 接入边界：https://docs.culva.dev/integrations
+- 记忆、证据与删除：https://docs.culva.dev/memory
+- 安全：https://docs.culva.dev/security
+- FAQ：https://docs.culva.dev/faq
+- 开源 Local Proxy：https://github.com/culva-dev/culva-local-proxy
 
 ## 参考文献
 
@@ -180,10 +180,10 @@ Source tombstone 会阻止同一个 source identity 在同一 memory generation 
 
 ## 披露与权利
 
-Veridical Tech, Inc. 开发 SPM 与 SPM-Polaris，因此与本报告存在直接产品利益。文中观测属于第一方结果，尚未得到第三方独立复现。报告使用了 AI 辅助编辑来帮助重组和润色；Veridical Tech, Inc. 已审查公开 claim boundary，并对发布内容负责。
+Veridical Tech, Inc. 开发 Culva 与 SPM-Polaris，因此与本报告存在直接产品利益。文中观测属于第一方结果，尚未得到第三方独立复现。报告使用了 AI 辅助编辑来帮助重组和润色；Veridical Tech, Inc. 已审查公开 claim boundary，并对发布内容负责。
 
 建议引用：
 
-> Veridical Tech, Inc. (2026). *SPM-Polaris：面向长时程 AI Agent 的证据治理记忆与上下文管理*（Version 1.0）。https://github.com/VeridicalTech/spmos-official/blob/main/publications/2026-08-23/technical-report-en.md
+> Veridical Tech, Inc. (2026). *SPM-Polaris：面向长时程 AI Agent 的证据治理记忆与上下文管理*（Version 1.0）。https://github.com/culva-dev/culva-official/blob/main/publications/2026-08-23/technical-report-en.md
 
 Copyright © 2026 Veridical Tech, Inc. All rights reserved. 允许公开阅读与引用；转载或衍生发布需获得发布者许可。

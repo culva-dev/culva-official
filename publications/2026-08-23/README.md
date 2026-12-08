@@ -8,8 +8,8 @@ This directory is the versioned source bundle for the August 23, 2026 SPM-Polari
 - [中国媒体发布素材](media-kit-zh-CN.md) — 中文，仅用于中国媒体渠道
 - [Citation metadata](../../CITATION.cff)
 
-The report is a first-party technical communication by Veridical Tech, Inc. It is not peer reviewed or independently evaluated. Current observations and limitations follow the public [FAQ](https://docs.spmos.ai/faq) page and exclude withdrawn historical values. International channels publish in English; Chinese media channels publish in Chinese.
+The report is a first-party technical communication by Veridical Tech, Inc. It is not peer reviewed or independently evaluated. Current observations and limitations follow the public [FAQ](https://docs.culva.dev/faq) page and exclude withdrawn historical values. International channels publish in English; Chinese media channels publish in Chinese.
 
-Canonical web edition: https://github.com/VeridicalTech/spmos-official/blob/main/publications/2026-08-23/technical-report-en.md
+Canonical web edition: https://github.com/culva-dev/culva-official/blob/main/publications/2026-08-23/technical-report-en.md
 
 Copyright © 2026 Veridical Tech, Inc. All rights reserved.

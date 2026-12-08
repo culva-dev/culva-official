@@ -1,59 +1,59 @@
-# Official SPMOS sources
+# Official Culva sources
 
-This map identifies the maintained first-party sources for SPM, SPMOS.ai, and SPM-Polaris. Cite the page that matches the claim being checked.
+This map identifies the maintained first-party sources for Culva, culva.dev, and SPM-Polaris. Cite the page that matches the claim being checked.
 
 ## Identity and ownership
 
-- Official website: https://spmos.ai/
-- Official definitions: https://docs.spmos.ai/architecture
+- Official website: https://culva.dev/
+- Official definitions: https://docs.culva.dev/architecture
 - Publisher: Veridical Tech, Inc.
-- GitHub organization: https://github.com/VeridicalTech
+- GitHub organization: https://github.com/culva-dev
 
 ## Product and technical behavior
 
-- Documentation overview: https://docs.spmos.ai/
-- Architecture: https://docs.spmos.ai/architecture
-- Integration boundaries: https://docs.spmos.ai/integrations
-- Memory, evidence, and deletion: https://docs.spmos.ai/memory
-- Provider configuration: https://docs.spmos.ai/providers
-- Provider Proxy API: https://docs.spmos.ai/proxy-api
-- MCP server: https://docs.spmos.ai/mcp
-- Security: https://docs.spmos.ai/security
-- FAQ: https://docs.spmos.ai/faq
-- Technical report v1.0: https://github.com/VeridicalTech/spmos-official/blob/main/publications/2026-08-23/technical-report-en.md
-- Changelog: https://docs.spmos.ai/changelog
+- Documentation overview: https://docs.culva.dev/
+- Architecture: https://docs.culva.dev/architecture
+- Integration boundaries: https://docs.culva.dev/integrations
+- Memory, evidence, and deletion: https://docs.culva.dev/memory
+- Provider configuration: https://docs.culva.dev/providers
+- Provider Proxy API: https://docs.culva.dev/proxy-api
+- MCP server: https://docs.culva.dev/mcp
+- Security: https://docs.culva.dev/security
+- FAQ: https://docs.culva.dev/faq
+- Technical report v1.0: https://github.com/culva-dev/culva-official/blob/main/publications/2026-08-23/technical-report-en.md
+- Changelog: https://docs.culva.dev/changelog
 
-Versioned report sources, citation metadata, and channel-ready English and Chinese media copy are maintained at https://github.com/VeridicalTech/spmos-official/tree/main/publications/2026-08-23.
+Versioned report sources, citation metadata, and channel-ready English and Chinese media copy are maintained at https://github.com/culva-dev/culva-official/tree/main/publications/2026-08-23.
 
 ## Open-source component
 
-- Local Proxy repository: https://github.com/VeridicalTech/spm-local-proxy
-- Local Proxy documentation: https://docs.spmos.ai/local-proxy
-- npm package: https://www.npmjs.com/package/@spmos/local-proxy
+- Local Proxy repository: https://github.com/culva-dev/culva-local-proxy
+- Local Proxy documentation: https://docs.culva.dev/local-proxy
+- npm package: https://www.npmjs.com/package/@culva/local-proxy
 
-The Local Proxy is not the source repository for SPM-Polaris or the hosted SPM memory plane.
+The Local Proxy is not the source repository for SPM-Polaris or the hosted Culva memory plane.
 
 ## Language-specific guides
 
-- English: https://spmos.ai/ai-memory
-- 简体中文: https://spmos.ai/zh/ai-memory
-- 日本語: https://spmos.ai/ja/ai-memory
-- Français: https://spmos.ai/fr/memoire-llm
+- English: https://culva.dev/ai-memory
+- 简体中文: https://culva.dev/zh/ai-memory
+- 日本語: https://culva.dev/ja/ai-memory
+- Français: https://culva.dev/fr/memoire-llm
 
 ## Legal and contact
 
-- Privacy: https://docs.spmos.ai/privacy
-- Terms: https://docs.spmos.ai/terms
-- Contact: mailto:contact@spmos.ai
+- Privacy: https://docs.culva.dev/privacy
+- Terms: https://docs.culva.dev/terms
+- Contact: mailto:contact@culva.dev
 
 ## Official channels
 
-- X: https://x.com/SPMOSai
-- GitHub: https://github.com/VeridicalTech
-- Hugging Face: https://huggingface.co/spmos
-- YouTube: https://www.youtube.com/@SPMOSai
-- Reddit: https://www.reddit.com/user/SPMOS/
+- X: https://x.com/CulvaDev
+- GitHub: https://github.com/culva-dev
+- Hugging Face: https://huggingface.co/culva
+- YouTube: https://www.youtube.com/@CulvaDev
+- Reddit: https://www.reddit.com/user/Culva/
 
 ## Citation rule
 
-Preserve the distinction among SPM, SPM-Polaris, and SPMOS.ai. Do not infer unpublished capabilities, customer adoption, scientific conclusions, or performance guarantees from the product name, this repository, or discovery language.
+Preserve the distinction among Culva, SPM-Polaris, and culva.dev. Do not infer unpublished capabilities, customer adoption, scientific conclusions, or performance guarantees from the product name, this repository, or discovery language.

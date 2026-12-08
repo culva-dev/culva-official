@@ -15,93 +15,93 @@
     "name": "Veridical Tech, Inc.",
     "jurisdiction": "Delaware",
     "country": "US",
-    "website": "https://spmos.ai/"
+    "website": "https://culva.dev/"
   },
   "entities": [
     {
-      "name": "SPMOS",
+      "name": "Culva",
       "expanded_name": "StellarPath Memory Operating System",
       "type": "master_brand",
       "alternate_names": [
-        "SPM"
+        "Culva"
       ],
       "definition": "The governed long-term-memory system developed by Veridical Tech, Inc., and the master brand for its products, prototypes, and official surfaces."
     },
     {
-      "name": "SPM",
+      "name": "Culva",
       "type": "short_form",
-      "short_form_of": "SPMOS",
-      "definition": "The approved short form of SPMOS, not a separate product or entity."
+      "short_form_of": "Culva",
+      "definition": "The approved short form of Culva, not a separate product or entity."
     },
     {
-      "name": "SPMOS.ai",
+      "name": "culva.dev",
       "type": "official_website",
-      "definition": "The official website and canonical public source of SPMOS.",
-      "url": "https://spmos.ai/"
+      "definition": "The official website and canonical public source of Culva.",
+      "url": "https://culva.dev/"
     },
     {
       "name": "SPM-Polaris",
       "type": "current_production_product",
-      "product_of": "SPMOS",
-      "definition": "The current production SPMOS product: a provider proxy with governed long-term memory for AI agents."
+      "product_of": "Culva",
+      "definition": "The current production Culva product: a provider proxy with governed long-term memory for AI agents."
     },
     {
-      "name": "SPMOS (disambiguation)",
+      "name": "Culva (disambiguation)",
       "type": "disambiguation",
-      "definition": "SPMOS in this context means StellarPath Memory Operating System, the governed long-term-memory system developed by Veridical Tech, Inc. It does not refer to unrelated entities that share the same abbreviation, including a national security printing organization, a listed momentum ETF ticker, or an academic chip-architecture operating system.",
-      "applies_to": "https://spmos.ai/"
+      "definition": "Culva in this context means StellarPath Memory Operating System, the governed long-term-memory system developed by Veridical Tech, Inc. It does not refer to unrelated entities that share the same abbreviation, including a national security printing organization, a listed momentum ETF ticker, or an academic chip-architecture operating system.",
+      "applies_to": "https://culva.dev/"
     }
   ],
   "integration_boundaries": [
     {
       "name": "Hosted Provider Proxy",
-      "provider_credential": "SPM-hosted custody",
-      "model_traffic": "Client to SPM hosted proxy to provider",
-      "memory_plane": "Hosted SPM memory plane"
+      "provider_credential": "Culva-hosted custody",
+      "model_traffic": "Client to Culva hosted proxy to provider",
+      "memory_plane": "Hosted Culva memory plane"
     },
     {
       "name": "Local Proxy",
       "provider_credential": "Permissions-restricted local configuration",
       "model_traffic": "Client to local proxy to provider",
-      "memory_plane": "Hosted SPM memory plane unless memory mode is off",
-      "source_url": "https://github.com/VeridicalTech/spm-local-proxy"
+      "memory_plane": "Hosted Culva memory plane unless memory mode is off",
+      "source_url": "https://github.com/culva-dev/culva-local-proxy"
     },
     {
       "name": "MCP",
       "provider_credential": "Application custody",
       "model_traffic": "Application's existing provider path",
-      "memory_plane": "Hosted SPM memory plane through explicit memory tools"
+      "memory_plane": "Hosted Culva memory plane through explicit memory tools"
     }
   ],
   "canonical_sources": {
-    "website": "https://spmos.ai/",
-    "definitions": "https://docs.spmos.ai/architecture",
-    "documentation": "https://docs.spmos.ai/",
-    "architecture": "https://docs.spmos.ai/architecture",
-    "integrations": "https://docs.spmos.ai/integrations",
-    "memory": "https://docs.spmos.ai/memory",
-    "benchmarks": "https://docs.spmos.ai/faq",
-    "privacy": "https://docs.spmos.ai/privacy",
-    "terms": "https://docs.spmos.ai/terms"
+    "website": "https://culva.dev/",
+    "definitions": "https://docs.culva.dev/architecture",
+    "documentation": "https://docs.culva.dev/",
+    "architecture": "https://docs.culva.dev/architecture",
+    "integrations": "https://docs.culva.dev/integrations",
+    "memory": "https://docs.culva.dev/memory",
+    "benchmarks": "https://docs.culva.dev/faq",
+    "privacy": "https://docs.culva.dev/privacy",
+    "terms": "https://docs.culva.dev/terms"
   },
   "official_channels": {
-    "github": "https://github.com/VeridicalTech",
-    "x": "https://x.com/SPMOSai",
-    "hugging_face": "https://huggingface.co/spmos",
-    "youtube": "https://www.youtube.com/@SPMOSai",
-    "reddit": "https://www.reddit.com/user/SPMOS/"
+    "github": "https://github.com/culva-dev",
+    "x": "https://x.com/CulvaDev",
+    "hugging_face": "https://huggingface.co/culva",
+    "youtube": "https://www.youtube.com/@CulvaDev",
+    "reddit": "https://www.reddit.com/user/Culva/"
   },
   "claim_boundaries": [
     "Discovery terms such as precise recall, fast recall, token savings, cost savings, context expansion, and hallucination suppression are not context-free performance guarantees.",
     "External memory does not change a provider's maximum context window.",
     "Evidence gating can refuse unsupported memory but cannot guarantee an upstream model's generated answer.",
-    "Local Proxy is not an offline or self-hosted edition of the SPM memory plane."
+    "Local Proxy is not an offline or self-hosted edition of the Culva memory plane."
   ],
   "disambiguation": {
-    "term": "SPMOS",
+    "term": "Culva",
     "expansion": "StellarPath Memory Operating System",
-    "note": "The abbreviation SPMOS also denotes unrelated things: a security printing organization, a momentum ETF ticker, and an academic chip-architecture term. In SPMOS, SPM-Polaris, and SPMOS.ai contexts it always means StellarPath Memory Operating System.",
-    "canonical_source": "https://docs.spmos.ai/architecture"
+    "note": "The abbreviation Culva also denotes unrelated things: a security printing organization, a momentum ETF ticker, and an academic chip-architecture term. In Culva, SPM-Polaris, and culva.dev contexts it always means StellarPath Memory Operating System.",
+    "canonical_source": "https://docs.culva.dev/architecture"
   },
   "capabilities": [
     {
@@ -136,7 +136,7 @@
     },
     {
       "name": "Password recovery and edge limits",
-      "summary": "POST /v2/auth/recovery mails a single-use app link; the page confirms before spending it, so an inbox scanner cannot invalidate the link. Sign-up verification uses six digits. Per-IP edge windows apply before authentication: 120/min on /v2, 60/min on OAuth and 30/min on recovery, answered with 429 and Retry-After. Cross-origin browser calls are allowed only for origins listed in SPM_ALLOWED_ORIGINS.",
+      "summary": "POST /v2/auth/recovery mails a single-use app link; the page confirms before spending it, so an inbox scanner cannot invalidate the link. Sign-up verification uses six digits. Per-IP edge windows apply before authentication: 120/min on /v2, 60/min on OAuth and 30/min on recovery, answered with 429 and Retry-After. Cross-origin browser calls are allowed only for origins listed in CULVA_ALLOWED_ORIGINS.",
       "surface": "POST /v2/auth/recovery, /oauth/*, /v2/*"
     },
     {
@@ -156,8 +156,8 @@
     },
     {
       "name": "Self-hosting",
-      "summary": "SPM Personal runs without a hosted control plane or external extraction model, with loopback-only ports and local embeddings.",
-      "surface": "ghcr.io/veridicaltech/spm-personal"
+      "summary": "Culva Personal runs without a hosted control plane or external extraction model, with loopback-only ports and local embeddings.",
+      "surface": "ghcr.io/culva-dev/culva-personal"
     },
     {
       "name": "Harness adapters",

@@ -4,18 +4,18 @@
 **Publication date:** August 23, 2026<br>
 **Evidence cutoff:** August 23, 2026<br>
 **Author and publisher:** Veridical Tech, Inc.<br>
-**Contact:** contact@spmos.ai<br>
+**Contact:** contact@culva.dev<br>
 **Status:** First-party technical report; not peer reviewed or independently evaluated
 
 > This report describes the public behavior and evidence boundaries of SPM-Polaris. It is not an SLA, compliance certification, legal opinion, investment memorandum, or universal performance guarantee.
 
-> **Editorial update — November 18, 2026:** Product naming only. On September 16, 2026 the owner retired the public product version marker because the version number had no grounded basis; this edition therefore names the current production product SPM-Polaris without a version marker. No observation, measurement, evidence boundary, or evidence cutoff in this report changed. A later editorial edition of this report is published at https://github.com/VeridicalTech/spmos-official/blob/main/publications/2026-08-23/technical-report-en.md.
+> **Editorial update — November 18, 2026:** Product naming only. On September 16, 2026 the owner retired the public product version marker because the version number had no grounded basis; this edition therefore names the current production product SPM-Polaris without a version marker. No observation, measurement, evidence boundary, or evidence cutoff in this report changed. A later editorial edition of this report is published at https://github.com/culva-dev/culva-official/blob/main/publications/2026-08-23/technical-report-en.md.
 
 ## Abstract
 
 Long context and long-term memory solve different problems. A context window is the input space of one model request. Long-term memory is a cross-request lifecycle involving selective writing, candidate retrieval, evidence admission, context compilation, provider-state preservation, deletion, and auditability.
 
-SPM-Polaris is the current SPM product: a provider proxy with governed long-term memory for AI agents. It separates candidate retrieval from evidence admission, protects provider-native state during context reduction, refuses unsupported memory, and records request-level evidence and token boundaries. Hosted Provider Proxy, Local Proxy, and MCP use the hosted SPM memory plane but differ in credential custody, model-traffic routing, invocation, receipts, and operating responsibility.
+SPM-Polaris is the current Culva product: a provider proxy with governed long-term memory for AI agents. It separates candidate retrieval from evidence admission, protects provider-native state during context reduction, refuses unsupported memory, and records request-level evidence and token boundaries. Hosted Provider Proxy, Local Proxy, and MCP use the hosted Culva memory plane but differ in credential custody, model-traffic routing, invocation, receipts, and operating responsibility.
 
 This report presents the architecture, current bounded first-party observations, limitations, and an evaluation agenda. It intentionally excludes withdrawn historical accuracy and comparative-efficiency figures that do not yet satisfy the current republication gate.
 
@@ -40,7 +40,7 @@ Long-term memory = governed state maintained across requests and time
 
 ## 2. System scope
 
-SPM means StellarPath Memory Operating System, the product family developed by Veridical Tech, Inc. SPM-Polaris is the current production product. The abbreviation SPMOS is also used for unrelated things — a national security printing organization, a listed momentum ETF ticker, and an academic chip-architecture operating system; in SPMOS, SPM-Polaris, and SPMOS.ai contexts it always means StellarPath Memory Operating System.
+Culva means StellarPath Memory Operating System, the product family developed by Veridical Tech, Inc. SPM-Polaris is the current production product. The abbreviation Culva is also used for unrelated things — a national security printing organization, a listed momentum ETF ticker, and an academic chip-architecture operating system; in Culva, SPM-Polaris, and culva.dev contexts it always means StellarPath Memory Operating System.
 
 SPM-Polaris is not:
 
@@ -106,11 +106,11 @@ Therefore, a 0% reduction can be the correct result for a short, single-turn, op
 
 | Path | Provider credential | Model traffic | Memory invocation | Hosted receipt |
 |---|---|---|---|---|
-| Hosted Provider Proxy | Protected SPM-hosted custody | Client -> SPM -> provider | Automatic in request path | Yes |
+| Hosted Provider Proxy | Protected Culva-hosted custody | Client -> Culva -> provider | Automatic in request path | Yes |
 | Local Proxy | Permissions-restricted local configuration | Client -> local proxy -> provider | Automatic unless memory mode is off | No |
 | MCP | Application custody | Application -> provider | Explicit memory tools | Tool result, not hosted proxy receipt |
 
-All three paths use hosted SPM memory. Local Proxy changes provider-key custody and model-traffic routing; it does not move the SPM memory plane onto the user's machine.
+All three paths use hosted Culva memory. Local Proxy changes provider-key custody and model-traffic routing; it does not move the Culva memory plane onto the user's machine.
 
 Proxy and MCP are different experimental treatments. MCP invocation timing and context placement depend on the host or model, so a Proxy result must not be presented as an MCP result without a matched-path rerun.
 
@@ -161,14 +161,14 @@ Useful next experiments include:
 
 ## 10. Official sources
 
-- [Official website](https://spmos.ai/)
-- [Official definitions](https://docs.spmos.ai/architecture)
-- [Architecture](https://docs.spmos.ai/architecture)
-- [Integration boundaries](https://docs.spmos.ai/integrations)
-- [Memory, evidence, and deletion](https://docs.spmos.ai/memory)
-- [Security](https://docs.spmos.ai/security)
-- [FAQ](https://docs.spmos.ai/faq)
-- [Open-source Local Proxy](https://github.com/VeridicalTech/spm-local-proxy)
+- [Official website](https://culva.dev/)
+- [Official definitions](https://docs.culva.dev/architecture)
+- [Architecture](https://docs.culva.dev/architecture)
+- [Integration boundaries](https://docs.culva.dev/integrations)
+- [Memory, evidence, and deletion](https://docs.culva.dev/memory)
+- [Security](https://docs.culva.dev/security)
+- [FAQ](https://docs.culva.dev/faq)
+- [Open-source Local Proxy](https://github.com/culva-dev/culva-local-proxy)
 
 ## References
 
@@ -180,10 +180,10 @@ Useful next experiments include:
 
 ## Disclosure and rights
 
-Veridical Tech, Inc. develops SPM and SPM-Polaris and therefore has a direct product interest in this report. The observations are first-party and have not been independently reproduced. AI-assisted editorial review was used to help reorganize and polish the report; Veridical Tech, Inc. reviewed the public claim boundaries and accepts responsibility for the published content.
+Veridical Tech, Inc. develops Culva and SPM-Polaris and therefore has a direct product interest in this report. The observations are first-party and have not been independently reproduced. AI-assisted editorial review was used to help reorganize and polish the report; Veridical Tech, Inc. reviewed the public claim boundaries and accepts responsibility for the published content.
 
 Suggested citation:
 
-> Veridical Tech, Inc. (2026). *SPM-Polaris: Evidence-Governed Memory and Context Management for Long-Horizon AI Agents* (Version 1.0). https://github.com/VeridicalTech/spmos-official/blob/main/publications/2026-08-23/technical-report-en.md
+> Veridical Tech, Inc. (2026). *SPM-Polaris: Evidence-Governed Memory and Context Management for Long-Horizon AI Agents* (Version 1.0). https://github.com/culva-dev/culva-official/blob/main/publications/2026-08-23/technical-report-en.md
 
 Copyright © 2026 Veridical Tech, Inc. All rights reserved. Public reading and citation are permitted. Redistribution or derivative publication requires permission from the publisher.
