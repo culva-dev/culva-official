@@ -6,13 +6,13 @@
 
 ## Definiciones oficiales
 
-- **Culva**: StellarPath Memory Operating System, el sistema de memoria a largo plazo gobernada desarrollado por Veridical Tech, Inc., y la marca principal de sus productos, prototipos y superficies oficiales.
+- **Culva**: el sistema de memoria a largo plazo gobernada desarrollado por y la marca principal de sus productos, prototipos y superficies oficiales.
 - **Culva Ledger**: el producto de Culva: memoria, una puerta de evidencia que falla de forma cerrada, paquetes de evidencia portátiles y traspaso entre sesiones y agentes.
 - **culva.dev**: el sitio web oficial y la fuente pública canónica de Culva.
 
 Estos nombres están relacionados, pero no son intercambiables. Culva es el nombre corto de la marca y la forma abreviada del producto; ni Culva ni Culva Ledger son abreviaturas.
 
-> **Desambiguación.** Culva no es una abreviatura, y Culva Ledger tampoco. Históricamente el sistema se publicó como SPMOS, cuya abreviatura SPM también designaba cosas sin relación: un organismo nacional de impresión de seguridad, un ticker de ETF de momentum cotizado y un término académico de sistema operativo para arquitectura de chip. En los contextos Culva, Culva Ledger y culva.dev, SPM siempre significó StellarPath Memory Operating System.
+> **Desambiguación.** Culva no es una abreviatura, y Culva Ledger tampoco. Las abreviaturas retiradas ya no se usan. Las mismas letras aún pueden identificar organizaciones, instrumentos financieros o términos académicos ajenos a Culva.
 
 **Versión actual:** Culva Ledger 1.1.0rc3, versión candidata para autoalojamiento. El servicio alojado está en alfa privada.
 
@@ -65,4 +65,4 @@ Los usuarios pueden buscar esta categoría como memoria LLM, memoria de IA a lar
 - Documentación técnica: https://docs.culva.dev/
 - Local Proxy: https://github.com/culva-dev/culva-local-proxy
 
-Culva está desarrollado por **Veridical Tech, Inc.**
+Culva está desarrollado por **Culva**

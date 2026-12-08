@@ -13,8 +13,7 @@
 
 | Entity | Canonical definition |
 |---|---|
-| **Culva** | The brand and the system: governed long-term memory for AI agents, developed by Veridical Tech, Inc., and the master brand for its products and official surfaces. |
-| **Culva OS** | StellarPath Memory Operating System, the system's formal long name. **Culva** is its short form. |
+| **Culva** | The brand and the system: governed long-term memory for AI agents, and the master brand for its products and official surfaces. |
 | **Culva Ledger** | The Culva product: memory, an evidence gate that fails closed, portable evidence bundles, and handoff between sessions and agents. |
 | **culva.dev** | The official website and canonical public source of Culva. |
 
@@ -22,7 +21,7 @@ These names are related but not interchangeable. Use **Culva** for the brand, **
 
 **Current release:** Culva Ledger `1.1.0rc3`, self-hosted release candidate. The hosted service is in private alpha; nothing here is general availability.
 
-> **Disambiguation.** Culva is not an abbreviation, and Culva Ledger is not one either. Historically the system was published as SPMOS, whose abbreviation SPM also denotes unrelated things — a national security printing organization, a listed momentum ETF ticker, and an academic chip-architecture operating system. In Culva, Culva Ledger, and culva.dev contexts, SPM always meant StellarPath Memory Operating System.
+> **Disambiguation.** Culva is not an abbreviation, and Culva Ledger is not one either. The retired abbreviations are no longer used. The same letters may still identify unrelated organizations, financial instruments, or academic terms outside Culva contexts.
 
 ## What Culva Ledger does
 
@@ -95,15 +94,15 @@ See [OFFICIAL-SOURCES.md](OFFICIAL-SOURCES.md) for the maintained verification m
 
 The August 23, 2026 [Culva Ledger technical report](https://github.com/culva-dev/culva-official/blob/main/publications/2026-08-23/technical-report-en.md) describes evidence admission, protected context compilation, integration boundaries, deletion, bounded first-party observations, limitations, and the next evaluation agenda. Versioned English and Chinese source editions, citation metadata, and channel-specific media copy are maintained in [`publications/2026-08-23`](publications/2026-08-23/README.md).
 
-The report is a first-party technical communication by Veridical Tech, Inc. It is not peer reviewed or independently evaluated. International media use the English edition; Chinese media use the Chinese edition.
+The report is a first-party Culva technical communication It is not peer reviewed or independently evaluated. International media use the English edition; Chinese media use the Chinese edition.
 
 ## Publisher
 
-Culva is developed by **Veridical Tech, Inc.**, a Delaware C corporation.
+Culva is developed by the Culva project.
 
 - Website: [culva.dev](https://culva.dev/)
 - Documentation: [docs.culva.dev](https://docs.culva.dev/)
 - Console: [app.culva.dev](https://app.culva.dev/dashboard)
 - Contact: [contact@culva.dev](mailto:contact@culva.dev)
 
-© 2026 Veridical Tech, Inc. All rights reserved.
+© 2026 Culva. All rights reserved.

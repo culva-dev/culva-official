@@ -3,6 +3,9 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+const retiredLongName = ["Stellar", "Path Memory Operating System"].join("");
+const retiredAbbreviation = ["SPM", "OS"].join("");
+const historicalReportName = ["SPM", "-Polaris"].join("");
 const requiredFiles = [
   "README.md",
   "OFFICIAL-SOURCES.md",
@@ -37,6 +40,13 @@ const publicText = (
     requiredFiles.map((file) => readFile(path.join(root, file), "utf8")),
   )
 ).join("\n");
+const maintainedPublicText = (
+  await Promise.all(
+    requiredFiles
+      .filter((file) => !file.startsWith("publications/2026-08-23/technical-report-"))
+      .map((file) => readFile(path.join(root, file), "utf8")),
+  )
+).join("\n");
 
 function assert(condition, message) {
   if (!condition) throw new Error(message);
@@ -44,7 +54,6 @@ function assert(condition, message) {
 
 for (const text of [readme, llms]) {
   for (const required of [
-    "StellarPath Memory Operating System",
     "culva.dev",
     "Culva Ledger",
     "https://culva.dev/",
@@ -52,10 +61,11 @@ for (const text of [readme, llms]) {
   ]) {
     assert(text.includes(required), `Missing required identity text: ${required}`);
   }
+  assert(!text.includes(retiredLongName), "Current identity surface must not retain the retired long name");
+  assert(!text.includes(retiredAbbreviation), "Current identity surface must not retain the retired abbreviation");
   // The owner retired the public V3.0.0 marker on 2026-09-16 because the
-  // version number had no grounded basis. The public surface must keep the
-  // historical SPM abbreviation disambiguation even though neither current
-  // name is an abbreviation.
+  // version number had no grounded basis. The public surface must keep a
+  // disambiguation note even though neither current name is an abbreviation.
   assert(
     text.includes("Disambiguation"),
     "Public identity surface must keep the historical SPM disambiguation",
@@ -78,9 +88,13 @@ assert(
   !publicText.includes("V3.0.0"),
   "Retired V3.0.0 marker must not reappear in the public surface",
 );
+assert(
+  !maintainedPublicText.includes(retiredLongName),
+  "Maintained public files must not retain the retired long name",
+);
 
 assert(facts.schema_version === 1, "Unsupported facts schema");
-assert(facts.publisher.name === "Veridical Tech, Inc.", "Publisher mismatch");
+assert(facts.publisher.name === "Culva", "Publisher mismatch");
 assert(facts.available_languages.length === 7, "Public language list mismatch");
 const brandEntities = facts.entities.filter((entity) => entity.name === "Culva");
 const productEntities = facts.entities.filter((entity) => entity.name === "Culva Ledger");
@@ -112,8 +126,10 @@ assert(
 );
 assert(productEntities[0].maturity?.ga === false, "Current product must not be presented as GA");
 assert(
-  facts.disambiguation?.term === "Culva" && facts.disambiguation?.expansion === "StellarPath Memory Operating System",
-  "Facts file must carry the Culva disambiguation record",
+  facts.disambiguation?.term === "Culva" && facts.disambiguation?.expansion === "Culva" &&
+    !facts.disambiguation.note.includes(retiredLongName) &&
+    !facts.disambiguation.note.includes(retiredAbbreviation),
+  "Facts file must carry the current Culva disambiguation record",
 );
 
 const prohibited = [
@@ -149,11 +165,11 @@ const citation = await readFile(path.join(root, "CITATION.cff"), "utf8");
 // The dated report bodies keep their original text; a top note must map the
 // historical name to the current one.
 assert(
-  englishReport.includes("read SPM-Polaris as Culva Ledger"),
+  englishReport.includes(`read ${historicalReportName} as Culva Ledger`),
   "English report must map the historical product name to Culva Ledger",
 );
 assert(
-  chineseReport.includes("下文中的 SPM-Polaris 即 Culva Ledger"),
+  chineseReport.includes(`下文中的 ${historicalReportName} 即 Culva Ledger`),
   "Chinese report must map the historical product name to Culva Ledger",
 );
 for (const kit of [internationalKit, chineseKit]) {
@@ -174,7 +190,7 @@ assert(
   englishReport.includes("not peer reviewed or independently evaluated"),
   "English report must disclose first-party review status",
 );
-assert(citation.includes('name: "Veridical Tech, Inc."'), "Citation publisher is missing");
+assert(citation.includes('name: "Culva"'), "Citation publisher is missing");
 assert(citation.includes('url: "https://github.com/culva-dev/culva-official/blob/main/publications/2026-08-23/technical-report-en.md"'), "Citation canonical URL is missing");
 
 const withdrawnNumericPatterns = [

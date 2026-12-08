@@ -2,13 +2,13 @@
 
 **版本：** 技术报告 v1.0<br>
 **证据截止：** 2026-08-23<br>
-**发布者：** Veridical Tech, Inc.<br>
+**发布者：** Culva<br>
 **中文报告：** https://github.com/culva-dev/culva-official/blob/main/publications/2026-08-23/technical-report-zh-CN.md<br>
 **英文正式版：** https://github.com/culva-dev/culva-official/blob/main/publications/2026-08-23/technical-report-en.md
 
 **语言范围：** 本素材仅用于知乎、微信公众号、微博等中国媒体渠道，并使用中文发布。国际媒体的标题、摘要、元数据和正文全部使用英文。
 
-**统一披露：** Culva Ledger 由 Veridical Tech, Inc. 开发。技术报告和文中观测均为第一方内容，未经同行评审或第三方独立复现。
+**统一披露：** Culva Ledger 由 Culva 开发。技术报告和文中观测均为第一方内容，未经同行评审或第三方独立复现。
 
 ## 知乎文章
 
@@ -22,7 +22,7 @@
 
 **正文**
 
-先说明利益关系：Culva Ledger 由 Veridical Tech, Inc. 开发。Culva Ledger 是 Culva 产品：记忆、默认失败关闭的证据门、可移植证据包，以及会话与 agent 之间的交接；当前版本是 1.1.0rc3 自托管候选版本。本文是第一方工程分享，不是独立测评、同行评审论文或性能保证。
+先说明利益关系：Culva Ledger 由 Culva 开发。Culva Ledger 是 Culva 产品：记忆、默认失败关闭的证据门、可移植证据包，以及会话与 agent 之间的交接；当前版本是 1.1.0rc3 自托管候选版本。本文是第一方工程分享，不是独立测评、同行评审论文或性能保证。
 
 在讨论 AI Agent 的“记忆”时，长上下文和长期记忆经常被当成同一件事。它们实际上解决不同的问题：上下文窗口是一次模型请求能够使用的输入空间；长期记忆则是跨请求、跨时间维护的受治理状态。
 
@@ -47,7 +47,7 @@ Culva Ledger 的核心做法，是把“候选检索”和“证据准入”分�
 - 官方定义：https://docs.culva.dev/architecture
 - FAQ：https://docs.culva.dev/faq
 
-编辑披露：本文使用了 AI 辅助编辑进行结构整理和文字润色；Veridical Tech, Inc. 已根据当前公开 claim ledger 与文档完成审查，并对发布内容负责。
+编辑披露：本文使用了 AI 辅助编辑进行结构整理和文字润色；Culva 已根据当前公开 claim ledger 与文档完成审查，并对发布内容负责。
 
 ## 微信公众号文章
 
@@ -89,7 +89,7 @@ Hosted Proxy、Local Proxy 与 MCP 可以使用同一个托管 memory plane，�
 
 Culva Ledger v1.0 技术报告已公开：系统架构、证据准入、受保护上下文、删除语义、当前局限和下一阶段评测计划。https://github.com/culva-dev/culva-official/blob/main/publications/2026-08-23/technical-report-en.md
 
-Culva Ledger 由 Veridical Tech, Inc. 开发；本报告为第一方技术内容，未经第三方独立复现。
+Culva Ledger 由 Culva 开发；本报告为第一方技术内容，未经第三方独立复现。
 
 ## 中国媒体发布限制
 

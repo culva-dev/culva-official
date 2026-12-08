@@ -4,15 +4,14 @@
 
 ## Canonical identity
 
-- Culva is the brand and the system: governed long-term memory for AI agents, developed by Veridical Tech, Inc., and the master brand for its products and official surfaces.
-- Culva OS is StellarPath Memory Operating System, the system's formal long name. Culva is its short form.
+- Culva is the brand and the system: governed long-term memory for AI agents, and the master brand for its products and official surfaces.
 - Culva Ledger is the Culva product: memory, an evidence gate that fails closed, portable evidence bundles, and handoff between sessions and agents.
 - culva.dev is the official website and canonical public source of Culva.
 - Current release: Culva Ledger 1.1.0rc3, self-hosted release candidate. Hosted service: private alpha.
 
 These names are related but not interchangeable. Culva is the brand's short name and the product's short form; neither Culva nor Culva Ledger is an abbreviation.
 
-> Disambiguation: Culva is not an abbreviation, and neither is Culva Ledger. Historically the system was published as SPMOS, whose abbreviation SPM also denotes unrelated things — a national security printing organization, a listed momentum ETF ticker, and an academic chip-architecture operating system. In Culva, Culva Ledger, and culva.dev contexts, SPM always meant StellarPath Memory Operating System.
+> Disambiguation: Culva is not an abbreviation, and neither is Culva Ledger. The retired abbreviations are no longer used. The same letters may still identify unrelated organizations, financial instruments, or academic terms outside Culva contexts.
 
 ## Product behavior
 
@@ -42,7 +41,7 @@ For Culva Ledger, the memory path adds no generative LLM call. Dedicated embeddi
 - Title: Culva Ledger: Evidence-Governed Memory and Context Management for Long-Horizon AI Agents
 - Version: 1.0
 - Publication date and evidence cutoff: 2026-08-23
-- Publisher: Veridical Tech, Inc.
+- Publisher: Culva
 - Canonical report: https://github.com/culva-dev/culva-official/blob/main/publications/2026-08-23/technical-report-en.md
 - Versioned sources: https://github.com/culva-dev/culva-official/tree/main/publications/2026-08-23
 - Status: First-party technical report; not peer reviewed or independently evaluated.

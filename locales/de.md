@@ -6,13 +6,13 @@
 
 ## Offizielle Definitionen
 
-- **Culva**: StellarPath Memory Operating System, das von Veridical Tech, Inc. entwickelte gesteuerte Langzeitspeicher-System und die Master-Marke für seine Produkte, Prototypen und offiziellen Oberflächen.
+- **Culva**: das von Culva entwickelte gesteuerte Langzeitspeicher-System und die Master-Marke für seine Produkte, Prototypen und offiziellen Oberflächen.
 - **Culva Ledger**: das Culva-Produkt: Speicher, ein beweisbasierter Gatekeeper mit Fail-Closed-Verhalten, portable Evidenzpakete sowie Übergaben zwischen Sitzungen und Agents.
 - **culva.dev**: die offizielle Website und kanonische öffentliche Quelle von Culva.
 
 Diese Namen stehen in Beziehung zueinander, sind aber nicht austauschbar. Culva ist der Kurzname der Marke und die Kurzform des Produkts; weder Culva noch Culva Ledger ist eine Abkürzung.
 
-> **Disambiguierung.** Culva ist keine Abkürzung, Culva Ledger ebenso wenig. Historisch wurde das System als SPMOS veröffentlicht; dessen Abkürzung SPM stand auch für sachfremde Dinge: eine nationale Sicherheitsdruckerei, eine notierte Momentum-ETF-Kürzel und einen akademischen Begriff für ein Betriebssystem für Chip-Architektur. In den Kontexten Culva, Culva Ledger und culva.dev bezeichnete SPM stets StellarPath Memory Operating System.
+> **Disambiguierung.** Culva ist keine Abkürzung, Culva Ledger ebenso wenig. Die zurückgezogenen Abkürzungen werden nicht mehr verwendet. Dieselben Buchstaben können außerhalb des Culva-Kontexts weiterhin für sachfremde Organisationen, Finanzinstrumente oder akademische Begriffe stehen.
 
 **Aktuelle Version:** Culva Ledger 1.1.0rc3, selbst gehosteter Release-Kandidat. Der gehostete Dienst befindet sich in privater Alpha.
 
@@ -65,4 +65,4 @@ Nutzer können diese Kategorie als LLM-Speicher, KI-Langzeitgedächtnis, Speiche
 - Technische Dokumentation: https://docs.culva.dev/
 - Local Proxy: https://github.com/culva-dev/culva-local-proxy
 
-Culva wird von **Veridical Tech, Inc.** entwickelt.
+Culva wird von **Culva** entwickelt.

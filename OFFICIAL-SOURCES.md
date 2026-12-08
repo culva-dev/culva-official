@@ -6,7 +6,7 @@ This map identifies the maintained first-party sources for Culva, culva.dev, and
 
 - Official website: https://culva.dev/
 - Official definitions: https://docs.culva.dev/architecture
-- Publisher: Veridical Tech, Inc.
+- Publisher: Culva
 - GitHub organization: https://github.com/culva-dev
 
 ## Product and technical behavior

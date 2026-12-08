@@ -6,13 +6,13 @@
 
 ## 공식 정의
 
-- **Culva**: StellarPath Memory Operating System. Veridical Tech, Inc.가 개발한 거버넌스 기반 장기 메모리 시스템이자, 그 제품·프로토타입·공식 채널의 마스터 브랜드입니다.
+- **Culva**: Culva가 개발한 거버넌스 기반 장기 메모리 시스템이자, 그 제품·프로토타입·공식 채널의 마스터 브랜드입니다.
 - **Culva Ledger**: Culva 제품으로, 메모리, 페일 클로즈 방식의 증거 게이트, 이식 가능한 증거 번들, 세션과 에이전트 간 인계를 제공합니다.
 - **culva.dev**: Culva의 공식 웹사이트이자 정식 공개 정보 출처입니다.
 
 이 이름들은 서로 관련되어 있지만 같은 의미로 바꿔 쓸 수 없습니다. Culva는 브랜드의 짧은 이름이자 제품의 줄임말이며, Culva와 Culva Ledger 모두 약어가 아닙니다.
 
-> **Disambiguation(의미 구분).** Culva는 약어가 아니며 Culva Ledger도 약어가 아닙니다. 역사적으로 이 시스템은 SPMOS로 공개되었고, 그 약어 SPM은 무관한 대상과도 겹쳤습니다 — 국가 보안 인쇄 기관, 상장 모멘텀 ETF 티커, 그리고 학술적 칩 아키텍처 운영체제 용어 등입니다. Culva, Culva Ledger, culva.dev 맥락에서 SPM은 항상 StellarPath Memory Operating System을 뜻했습니다.
+> **Disambiguation(의미 구분).** Culva는 약어가 아니며 Culva Ledger도 약어가 아닙니다. 폐기된 약어는 더 이상 사용하지 않습니다. 같은 글자가 Culva와 무관한 기관, 금융 상품 또는 학술 용어를 가리킬 수 있습니다.
 
 **현재 버전:** Culva Ledger 1.1.0rc3, 자체 호스팅 릴리스 후보. 호스팅 서비스는 비공개 알파 단계입니다.
 
@@ -65,4 +65,4 @@ Local Proxy는 Culva 메모리 플레인의 오프라인 또는 자체 호스팅
 - 기술 문서: https://docs.culva.dev/
 - Local Proxy: https://github.com/culva-dev/culva-local-proxy
 
-Culva는 **Veridical Tech, Inc.**가 개발합니다.
+Culva는 **Culva**가 개발합니다.

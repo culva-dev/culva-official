@@ -12,7 +12,7 @@
     "ko"
   ],
   "publisher": {
-    "name": "Veridical Tech, Inc.",
+    "name": "Culva",
     "jurisdiction": "Delaware",
     "country": "US",
     "website": "https://culva.dev/"
@@ -21,7 +21,7 @@
     {
       "name": "Culva",
       "type": "master_brand",
-      "definition": "The governed long-term-memory system developed by Veridical Tech, Inc., and the master brand for its products, prototypes, and official surfaces. Culva is the brand's short name, not an abbreviation."
+      "definition": "The governed long-term-memory system and the master brand for its products, prototypes, and official surfaces. Culva is the brand's short name, not an abbreviation."
     },
     {
       "name": "Culva Ledger",
@@ -47,7 +47,7 @@
     {
       "name": "Culva (disambiguation)",
       "type": "disambiguation",
-      "definition": "Culva in this context means StellarPath Memory Operating System, the governed long-term-memory system developed by Veridical Tech, Inc. Culva is not an abbreviation, and Culva Ledger is not one either. The historical SPM abbreviation also denotes unrelated things, including a national security printing organization, a listed momentum ETF ticker, and an academic chip-architecture operating system.",
+      "definition": "Culva in this context means the governed long-term-memory system Culva is not an abbreviation, and Culva Ledger is not one either. The same letters may identify unrelated organizations, financial instruments, and academic terms outside Culva contexts.",
       "applies_to": "https://culva.dev/"
     }
   ],
@@ -98,8 +98,8 @@
   ],
   "disambiguation": {
     "term": "Culva",
-    "expansion": "StellarPath Memory Operating System",
-    "note": "Culva is not an abbreviation, and neither is Culva Ledger. Historically the system was published as SPMOS, whose abbreviation SPM also denotes unrelated things: a security printing organization, a momentum ETF ticker, and an academic chip-architecture term. In Culva, Culva Ledger, and culva.dev contexts, SPM always meant StellarPath Memory Operating System.",
+    "expansion": "Culva",
+    "note": "Culva is not an abbreviation, and neither is Culva Ledger. The retired abbreviations are no longer used. The same letters may identify unrelated organizations, financial instruments, and academic terms outside Culva contexts.",
     "canonical_source": "https://docs.culva.dev/architecture"
   },
   "capabilities": [

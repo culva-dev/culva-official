@@ -1,17 +1,17 @@
 cff-version: 1.2.0
 message: "If you cite this technical report, use the following metadata."
-title: "SPM-Polaris: Evidence-Governed Memory and Context Management for Long-Horizon AI Agents"
+title: "Culva Ledger: Evidence-Governed Memory and Context Management for Long-Horizon AI Agents"
 type: report
 version: "1.0"
 date-released: 2026-08-23
 authors:
-  - name: "Veridical Tech, Inc."
+  - name: "Culva"
 publisher:
-  name: "Veridical Tech, Inc."
+  name: "Culva"
 url: "https://github.com/culva-dev/culva-official/blob/main/publications/2026-08-23/technical-report-en.md"
 repository-code: "https://github.com/culva-dev/culva-official"
 abstract: >-
-  A first-party technical report describing SPM-Polaris evidence
+  A first-party technical report describing Culva Ledger evidence
   admission, protected context compilation, integration boundaries,
   deletion, bounded production observations, limitations, and evaluation agenda.
 keywords:

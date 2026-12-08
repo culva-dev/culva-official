@@ -2,7 +2,7 @@
 
 **Release:** Technical report v1.0<br>
 **Evidence cutoff:** 2026-08-23<br>
-**Publisher:** Veridical Tech, Inc.<br>
+**Publisher:** Culva<br>
 **Canonical report:** https://github.com/culva-dev/culva-official/blob/main/publications/2026-08-23/technical-report-en.md<br>
 **Disclosure:** All posts must identify Veridical Tech as the developer of Culva Ledger and the evidence as first-party.
 
@@ -16,11 +16,11 @@ Governed long-term memory for AI agents. Evidence-gated recall, protected contex
 
 ### Reddit profile description
 
-Official culva.dev account. Culva (StellarPath Memory Operating System) is the product family; Culva Ledger is the current provider proxy with governed long-term memory for AI agents.
+Official culva.dev account. Culva is the governed long-term-memory system and product family; Culva Ledger is the current provider proxy with governed long-term memory for AI agents.
 
 ### YouTube channel description
 
-Culva is StellarPath Memory Operating System, the governed long-term memory product family for AI agents developed by Veridical Tech, Inc. Culva Ledger is the Culva product: memory, an evidence gate that fails closed, portable evidence bundles, and handoff between sessions and agents; the current release is a 1.1.0rc3 self-hosted release candidate. We publish first-party architecture, integration, evidence, benchmark-boundary, and release information.
+Culva is the governed long-term-memory product family for AI agents developed by Culva Culva Ledger is the Culva product: memory, an evidence gate that fails closed, portable evidence bundles, and handoff between sessions and agents; the current release is a 1.1.0rc3 self-hosted release candidate. We publish first-party architecture, integration, evidence, benchmark-boundary, and release information.
 
 Official website: https://culva.dev/
 
@@ -45,7 +45,7 @@ This release publishes *Culva Ledger: Evidence-Governed Memory and Context Manag
 The first-party technical report describes evidence admission, protected context compilation, Hosted Provider Proxy, Local Proxy, MCP, credential boundaries, deletion, current bounded observations, limitations, and the next evaluation agenda.
 
 - Publication date and evidence cutoff: August 23, 2026
-- Author and publisher: Veridical Tech, Inc.
+- Author and publisher: Culva
 - Canonical web edition: https://github.com/culva-dev/culva-official/blob/main/publications/2026-08-23/technical-report-en.md
 - Versioned source bundle: https://github.com/culva-dev/culva-official/tree/technical-report-v1.0/publications/2026-08-23
 - Status: not peer reviewed or independently evaluated
@@ -54,11 +54,11 @@ The attached PDF is the English international edition. A Chinese-language source
 
 ## Hugging Face organization card — English
 
-# Culva — StellarPath Memory Operating System
+# Culva — governed long-term memory for AI agents
 
-This is the official Hugging Face organization for **Culva** (StellarPath Memory Operating System), the governed long-term-memory system developed by **Veridical Tech, Inc.**
+This is the official Hugging Face organization for **Culva**, the governed long-term-memory system developed by **Culva**
 
-**culva.dev** is the official website and canonical public source. **Culva Ledger** is the current production product: a provider proxy with governed long-term memory for AI agents. Here Culva means StellarPath Memory Operating System; the same abbreviation also denotes unrelated things — a national security printing organization, a listed momentum ETF ticker, and an academic chip-architecture operating system.
+**culva.dev** is the official website and canonical public source. **Culva Ledger** is the current production product: a provider proxy with governed long-term memory for AI agents. Culva is not an abbreviation, and neither is Culva Ledger. Retired abbreviations are no longer used; the same letters may still identify unrelated organizations, financial instruments, or academic terms outside Culva contexts.
 
 Culva Ledger separates candidate retrieval from evidence admission, protects provider-native state during context reduction, and can refuse unsupported memory. Hosted Provider Proxy, Local Proxy, and MCP use the hosted Culva memory plane but have different credential, traffic, invocation, receipt, and operating boundaries.
 
@@ -77,7 +77,7 @@ The report and current observations are first-party, not peer reviewed, and not 
 
 Publish these as seven standalone posts, one per day at 13:00 UTC (21:00 Asia/Shanghai). Do not publish them as a thread or include sequence numbering in the post text.
 
-For Day 7, attach `https://docs.culva.dev/assets/spmos-technical-report-social.png` as the post image so the current 1200×630 brand-safe artwork is used even while an older X link-card cache expires.
+For Day 7, attach `https://docs.culva.dev/assets/culva-technical-report-social.png` as the post image so the current 1200×630 brand-safe artwork is used even while an older X link-card cache expires.
 
 **Day 1**
 
@@ -105,7 +105,7 @@ Current limits matter: no current public production-near accuracy anchor, no p99
 
 **Day 7**
 
-Our technical report describes evidence admission, protected context compilation, credential boundaries, deletion, current observations, and the evaluation work still needed. First-party report by Veridical Tech, Inc.: https://github.com/culva-dev/culva-official/blob/main/publications/2026-08-23/technical-report-en.md?utm_source=x
+Our technical report describes evidence admission, protected context compilation, credential boundaries, deletion, current observations, and the evaluation work still needed. First-party report by Culva: https://github.com/culva-dev/culva-official/blob/main/publications/2026-08-23/technical-report-en.md?utm_source=x
 
 ## Reddit profile post
 
@@ -115,7 +115,7 @@ We are treating agent memory as a governed request lifecycle, not top-k pasted i
 
 **Body**
 
-Disclosure first: Culva Ledger is developed by Veridical Tech, Inc., and this is a first-party engineering post rather than an independent evaluation.
+Disclosure first: Culva Ledger is developed by and this is a first-party engineering post rather than an independent evaluation.
 
 While building a hosted provider proxy, a local provider path, and MCP tools over one memory plane, we found that the difficult parts begin after retrieval:
 
@@ -141,7 +141,7 @@ Questions we would value feedback on:
 2. Which stale-fact, conflict, and hard-negative datasets best test evidence admission rather than retrieval alone?
 3. What deletion fault-injection sequence would adequately cover delayed jobs, reindexing, and replay?
 
-Editorial disclosure: the post received AI-assisted language editing and was reviewed against the current public claim ledger and documentation by Veridical Tech, Inc.
+Editorial disclosure: the post received AI-assisted language editing and was reviewed against the current public claim ledger and documentation by Culva
 
 ## YouTube community post
 
@@ -151,23 +151,23 @@ Our new Culva Ledger technical report explains how evidence admission, protected
 
 Read the report: https://github.com/culva-dev/culva-official/blob/main/publications/2026-08-23/technical-report-en.md
 
-Culva Ledger is developed by Veridical Tech, Inc. This is a first-party technical report, not an independent certification.
+Culva Ledger is developed by Culva This is a first-party technical report, not an independent certification.
 
 ## Zenodo metadata
 
 - Resource type: Technical report
 - Title: Culva Ledger: Evidence-Governed Memory and Context Management for Long-Horizon AI Agents
 - Creator type: Organization
-- Creator: Veridical Tech, Inc.
+- Creator: Culva
 - Publication date: 2026-08-23
 - Version: 1.0
 - Language: English
-- Publisher: Veridical Tech, Inc.
+- Publisher: Culva
 - Keywords: agent memory; LLM memory; long-term memory; context management; evidence provenance; Model Context Protocol; provider proxy; auditable memory; verifiable deletion
 - Related identifiers: https://culva.dev/ ; https://github.com/culva-dev/culva-official/blob/main/publications/2026-08-23/technical-report-en.md ; https://github.com/culva-dev/culva-official
-- Rights: Copyright © 2026 Veridical Tech, Inc. All rights reserved. Public reading and citation are permitted; redistribution or derivative publication requires permission.
-- Conflict disclosure: Veridical Tech, Inc. develops Culva and Culva Ledger and has a direct product interest in the report. Results are first-party and not independently reproduced.
-- Editorial disclosure: AI-assisted editorial review was used; Veridical Tech, Inc. reviewed and accepts responsibility for the published content.
+- Rights: Copyright © 2026 Culva All rights reserved. Public reading and citation are permitted; redistribution or derivative publication requires permission.
+- Conflict disclosure: Culva develops Culva and Culva Ledger and has a direct product interest in the report. Results are first-party and not independently reproduced.
+- Editorial disclosure: AI-assisted editorial review was used; Culva reviewed and accepts responsibility for the published content.
 
 ## Prohibited publication routes for this release
 
