@@ -1,6 +1,6 @@
 # Official Culva sources
 
-This map identifies the maintained first-party sources for Culva, culva.dev, and Culva Polaris. Cite the page that matches the claim being checked.
+This map identifies the maintained first-party sources for Culva, culva.dev, and Culva Ledger. Cite the page that matches the claim being checked.
 
 ## Identity and ownership
 
@@ -31,7 +31,7 @@ Versioned report sources, citation metadata, and channel-ready English and Chine
 - Local Proxy documentation: https://docs.culva.dev/local-proxy
 - npm package: https://www.npmjs.com/package/@culva/local-proxy
 
-The Local Proxy is not the source repository for Culva Polaris or the hosted Culva memory plane.
+The Local Proxy is not the source repository for Culva Ledger or the hosted Culva memory plane.
 
 ## Language-specific guides
 
@@ -56,4 +56,4 @@ The Local Proxy is not the source repository for Culva Polaris or the hosted Cul
 
 ## Citation rule
 
-Preserve the distinction among Culva, Culva Polaris, and culva.dev. Culva is the brand and the product's short name; neither name is an abbreviation. Do not infer unpublished capabilities, customer adoption, scientific conclusions, or performance guarantees from the product name, this repository, or discovery language.
+Preserve the distinction among Culva, Culva Ledger, and culva.dev. Culva is the brand and the product's short name; neither name is an abbreviation. Do not infer unpublished capabilities, customer adoption, scientific conclusions, or performance guarantees from the product name, this repository, or discovery language.

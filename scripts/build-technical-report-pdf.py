@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the publication-ready English SPM-Polaris technical report PDF."""
+"""Build the publication-ready English Culva Ledger technical report PDF."""
 
 from __future__ import annotations
 
@@ -34,9 +34,9 @@ from report_pdf_markdown import parse_body
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "publications" / "2026-08-23" / "technical-report-en.md"
-OUTPUT = ROOT / "output" / "pdf" / "SPM-Polaris-Technical-Report-v1.0-2026-08-23.pdf"
-LOGO_URL = "https://docs.culva.dev/assets/orbit-light-transparent.png"
-LOGO_SHA256 = "ff2dfef04166995bdf47013f7259a0158d0ae434aeaa97ef26918eff9db8227e"
+OUTPUT = ROOT / "output" / "pdf" / "Culva-Ledger-Technical-Report-v1.0-2026-08-23.pdf"
+LOGO_URL = "https://docs.culva.dev/assets/orbit-light-transparent.png?v=20261208"
+LOGO_SHA256 = "73dc031ac4d90871c88e169e7cc6ae25c0e9d779a37959efd4331831bb146768"
 LOGO_CACHE = ROOT / "output" / "assets" / "orbit-light-transparent.png"
 PAGE_WIDTH, PAGE_HEIGHT = A4
 MARGIN_X = 18 * mm
@@ -251,7 +251,7 @@ def page_chrome(canvas, doc) -> None:
         canvas.line(MARGIN_X, PAGE_HEIGHT - 13 * mm, PAGE_WIDTH - MARGIN_X, PAGE_HEIGHT - 13 * mm)
         canvas.setFont(REGULAR, 7.5)
         canvas.setFillColor(MUTED)
-        canvas.drawString(MARGIN_X, PAGE_HEIGHT - 10.3 * mm, "CULVA POLARIS TECHNICAL REPORT · VERSION 1.0")
+        canvas.drawString(MARGIN_X, PAGE_HEIGHT - 10.3 * mm, "CULVA LEDGER TECHNICAL REPORT · VERSION 1.0")
     canvas.setFont(REGULAR, 7.5)
     canvas.setFillColor(MUTED)
     canvas.drawString(MARGIN_X, 9.5 * mm, "VERIDICAL TECH, INC. · EVIDENCE CUTOFF 2026-08-23")

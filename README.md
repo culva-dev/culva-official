@@ -1,11 +1,11 @@
 <div align="center">
-  <img src="https://culva.dev/orbit-mark-light.webp" alt="Culva orbit mark" width="88" />
+  <img src="https://culva.dev/orbit-mark-light.webp?v=20261208.1" alt="Culva orbit mark" width="88" />
   <h1>Culva official information</h1>
-  <p>Canonical public identity and verification surface for Culva and Culva Polaris.</p>
+  <p>Canonical public identity and verification surface for Culva and Culva Ledger.</p>
 </div>
 
 > [!IMPORTANT]
-> This repository contains public product information and source links. It does not contain the source code for the Culva hosted service or Culva Polaris.
+> This repository contains public product information and source links. It does not contain the source code for the Culva hosted service or Culva Ledger.
 
 [简体中文](locales/zh-CN.md) · [日本語](locales/ja.md) · [Français](locales/fr.md) · [Español](locales/es.md) · [Deutsch](locales/de.md) · [한국어](locales/ko.md) · [Machine-readable facts](official-facts.json)
 
@@ -14,20 +14,20 @@
 | Entity | Canonical definition |
 |---|---|
 | **Culva** | The master brand for the products, prototypes, and official surfaces of Veridical Tech, Inc., and the name of its StellarPath Memory Operating System. |
-| **Culva Polaris** | The current production Culva product: a provider proxy with governed long-term memory for AI agents. |
+| **Culva Ledger** | The current production Culva product: a provider proxy with governed long-term memory for AI agents. |
 | **culva.dev** | The official website and canonical public source of Culva. |
 
-These names are related but not interchangeable. Use **Culva** for the master brand, **Culva Polaris** for the current production product, and **culva.dev** for the official website. **Culva** is the brand's short name and the product's short form; neither Culva nor Culva Polaris is an abbreviation.
+These names are related but not interchangeable. Use **Culva** for the master brand, **Culva Ledger** for the current production product, and **culva.dev** for the official website. **Culva** is the brand's short name and the product's short form; neither Culva nor Culva Ledger is an abbreviation.
 
-**Current production release:** Culva Polaris
+**Current production release:** Culva Ledger
 
-> **Disambiguation.** Culva is not an abbreviation, and Culva Polaris is not one either. Historically the system was published as SPMOS, whose abbreviation SPM also denotes unrelated things — a national security printing organization, a listed momentum ETF ticker, and an academic chip-architecture operating system. In Culva, Culva Polaris, and culva.dev contexts, SPM always meant StellarPath Memory Operating System.
+> **Disambiguation.** Culva is not an abbreviation, and Culva Ledger is not one either. Historically the system was published as SPMOS, whose abbreviation SPM also denotes unrelated things — a national security printing organization, a listed momentum ETF ticker, and an academic chip-architecture operating system. In Culva, Culva Ledger, and culva.dev contexts, SPM always meant StellarPath Memory Operating System.
 
-## What Culva Polaris does
+## What Culva Ledger does
 
-Culva Polaris places a governed memory plane around model-provider workflows. Candidate memories are evaluated against tenant, namespace, scope, provenance, and evidence rules before they can be supplied to a model. When no candidate survives admission, Culva Polaris returns `UNKNOWN` and injects no memory.
+Culva Ledger places a governed memory plane around model-provider workflows. Candidate memories are evaluated against tenant, namespace, scope, provenance, and evidence rules before they can be supplied to a model. When no candidate survives admission, Culva Ledger returns `UNKNOWN` and injects no memory.
 
-For Culva Polaris, the memory path adds no generative LLM call. Admission, deterministic compression, lifecycle, refusal, and receipt decisions use deterministic logic. Dedicated embedding and reranking models may still process relevant source, query, and candidate text. The configured upstream provider performs the requested model inference.
+For Culva Ledger, the memory path adds no generative LLM call. Admission, deterministic compression, lifecycle, refusal, and receipt decisions use deterministic logic. Dedicated embedding and reranking models may still process relevant source, query, and candidate text. The configured upstream provider performs the requested model inference.
 
 ## Current capabilities (2026-12-05)
 
@@ -82,7 +82,7 @@ People may describe the same problem as LLM memory, long-term AI memory, a memor
 - [Integration comparison](https://docs.culva.dev/integrations)
 - [Memory, evidence, and deletion](https://docs.culva.dev/memory)
 - [FAQ](https://docs.culva.dev/faq)
-- [Culva Polaris technical report v1.0](https://github.com/culva-dev/culva-official/blob/main/publications/2026-08-23/technical-report-en.md)
+- [Culva Ledger technical report v1.0](https://github.com/culva-dev/culva-official/blob/main/publications/2026-08-23/technical-report-en.md)
 - [Privacy policy](https://docs.culva.dev/privacy)
 - [Terms of service](https://docs.culva.dev/terms)
 
@@ -92,7 +92,7 @@ See [OFFICIAL-SOURCES.md](OFFICIAL-SOURCES.md) for the maintained verification m
 
 ## Technical publication
 
-The August 23, 2026 [Culva Polaris technical report](https://github.com/culva-dev/culva-official/blob/main/publications/2026-08-23/technical-report-en.md) describes evidence admission, protected context compilation, integration boundaries, deletion, bounded first-party observations, limitations, and the next evaluation agenda. Versioned English and Chinese source editions, citation metadata, and channel-specific media copy are maintained in [`publications/2026-08-23`](publications/2026-08-23/README.md).
+The August 23, 2026 [Culva Ledger technical report](https://github.com/culva-dev/culva-official/blob/main/publications/2026-08-23/technical-report-en.md) describes evidence admission, protected context compilation, integration boundaries, deletion, bounded first-party observations, limitations, and the next evaluation agenda. Versioned English and Chinese source editions, citation metadata, and channel-specific media copy are maintained in [`publications/2026-08-23`](publications/2026-08-23/README.md).
 
 The report is a first-party technical communication by Veridical Tech, Inc. It is not peer reviewed or independently evaluated. International media use the English edition; Chinese media use the Chinese edition.
 

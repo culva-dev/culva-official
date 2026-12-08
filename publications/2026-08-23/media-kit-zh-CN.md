@@ -1,4 +1,4 @@
-# SPM-Polaris 技术报告：中国媒体发布素材
+# Culva Ledger 技术报告：中国媒体发布素材
 
 **版本：** 技术报告 v1.0<br>
 **证据截止：** 2026-08-23<br>
@@ -8,7 +8,7 @@
 
 **语言范围：** 本素材仅用于知乎、微信公众号、微博等中国媒体渠道，并使用中文发布。国际媒体的标题、摘要、元数据和正文全部使用英文。
 
-**统一披露：** SPM-Polaris 由 Veridical Tech, Inc. 开发。技术报告和文中观测均为第一方内容，未经同行评审或第三方独立复现。
+**统一披露：** Culva Ledger 由 Veridical Tech, Inc. 开发。技术报告和文中观测均为第一方内容，未经同行评审或第三方独立复现。
 
 ## 知乎文章
 
@@ -18,17 +18,17 @@
 
 **摘要**
 
-更大的上下文窗口可以容纳更多输入，却不会自动解决记忆的写入、证据准入、状态保护、删除和审计问题。本文从 SPM-Polaris 的工程实践出发，说明 AI Agent 长期记忆为什么需要独立的治理层，并明确当前证据能够支持和不能支持的结论。
+更大的上下文窗口可以容纳更多输入，却不会自动解决记忆的写入、证据准入、状态保护、删除和审计问题。本文从 Culva Ledger 的工程实践出发，说明 AI Agent 长期记忆为什么需要独立的治理层，并明确当前证据能够支持和不能支持的结论。
 
 **正文**
 
-先说明利益关系：SPM-Polaris 由 Veridical Tech, Inc. 开发。本文是第一方工程分享，不是独立测评、同行评审论文或性能保证。
+先说明利益关系：Culva Ledger 由 Veridical Tech, Inc. 开发。本文是第一方工程分享，不是独立测评、同行评审论文或性能保证。
 
 在讨论 AI Agent 的“记忆”时，长上下文和长期记忆经常被当成同一件事。它们实际上解决不同的问题：上下文窗口是一次模型请求能够使用的输入空间；长期记忆则是跨请求、跨时间维护的受治理状态。
 
 即使模型能够接收很长的历史，系统仍然必须回答几个工程问题：哪些内容值得长期保存？召回内容是用户明确陈述、外部观察，还是 assistant 的提议？内容是否已经失效、被替代或删除？压缩旧历史时，会不会破坏 system/developer 指令、tool call 与 result 的对应关系、Provider 管理的会话状态、thinking block 或多模态对象？一次请求结束后，开发者能否解释系统召回了什么、删除了什么，以及为什么保持原样转发？
 
-SPM-Polaris 的核心做法，是把“候选检索”和“证据准入”分开。文本相似并不自动代表事实可靠。候选内容在进入模型上下文前，还需要经过 tenant、namespace、generation、scope、source state 和 provenance 等边界检查。如果没有候选满足准入条件，系统会返回明确的空结果或拒绝状态，不注入记忆。
+Culva Ledger 的核心做法，是把“候选检索”和“证据准入”分开。文本相似并不自动代表事实可靠。候选内容在进入模型上下文前，还需要经过 tenant、namespace、generation、scope、source state 和 provenance 等边界检查。如果没有候选满足准入条件，系统会返回明确的空结果或拒绝状态，不注入记忆。
 
 这也意味着，上下文压缩不能只按 token 数量或时间顺序截断。system/developer 指令、最新任务、tool linkage、Provider lineage、thinking state、多模态内容，以及无法安全重建的未知字段，都可能属于受保护状态。较旧的完整 exchange 只有在证据能够覆盖精确来源集合时才适合移除；如果安全条件不足，保持 passthrough 才是正确行为。因此，短请求、单轮请求或包含不透明 Provider 状态的请求出现 0% reduction，并不表示系统失效。
 
@@ -57,7 +57,7 @@ SPM-Polaris 的核心做法，是把“候选检索”和“证据准入”分�
 
 **导语**
 
-长上下文提供输入空间，长期记忆管理跨请求状态。真正困难的是：什么可以写入、什么可以召回、什么能够安全删除，以及一次请求能否被解释和审计。SPM-Polaris v1.0 技术报告公开了我们的工程边界、有限观测和下一阶段评测计划。
+长上下文提供输入空间，长期记忆管理跨请求状态。真正困难的是：什么可以写入、什么可以召回、什么能够安全删除，以及一次请求能否被解释和审计。Culva Ledger v1.0 技术报告公开了我们的工程边界、有限观测和下一阶段评测计划。
 
 **文末行动项**
 
@@ -71,7 +71,7 @@ SPM-Polaris 的核心做法，是把“候选检索”和“证据准入”分�
 
 **2/6**
 
-相似文本不自动等于可靠事实。SPM-Polaris 把候选检索和证据准入分开，并在注入前检查 tenant、namespace、generation、scope、source state 与 provenance。没有合格证据时，不注入记忆。
+相似文本不自动等于可靠事实。Culva Ledger 把候选检索和证据准入分开，并在注入前检查 tenant、namespace、generation、scope、source state 与 provenance。没有合格证据时，不注入记忆。
 
 **3/6**
 
@@ -87,9 +87,9 @@ Hosted Proxy、Local Proxy 与 MCP 可以使用同一个托管 memory plane，�
 
 **6/6**
 
-SPM-Polaris v1.0 技术报告已公开：系统架构、证据准入、受保护上下文、删除语义、当前局限和下一阶段评测计划。https://github.com/culva-dev/culva-official/blob/main/publications/2026-08-23/technical-report-en.md
+Culva Ledger v1.0 技术报告已公开：系统架构、证据准入、受保护上下文、删除语义、当前局限和下一阶段评测计划。https://github.com/culva-dev/culva-official/blob/main/publications/2026-08-23/technical-report-en.md
 
-SPM-Polaris 由 Veridical Tech, Inc. 开发；本报告为第一方技术内容，未经第三方独立复现。
+Culva Ledger 由 Veridical Tech, Inc. 开发；本报告为第一方技术内容，未经第三方独立复现。
 
 ## 中国媒体发布限制
 

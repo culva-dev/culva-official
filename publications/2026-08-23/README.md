@@ -1,6 +1,6 @@
-# SPM-Polaris technical report v1.0
+# Culva Ledger technical report v1.0
 
-This directory is the versioned source bundle for the August 23, 2026 SPM-Polaris technical report.
+This directory is the versioned source bundle for the August 23, 2026 Culva Ledger technical report.
 
 - [English report](technical-report-en.md)
 - [简体中文报告](technical-report-zh-CN.md) — for Chinese-language official channels and repository access

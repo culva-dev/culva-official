@@ -46,7 +46,7 @@ for (const text of [readme, llms]) {
   for (const required of [
     "StellarPath Memory Operating System",
     "culva.dev",
-    "Culva Polaris",
+    "Culva Ledger",
     "https://culva.dev/",
     "https://docs.culva.dev/architecture",
   ]) {
@@ -60,7 +60,16 @@ for (const text of [readme, llms]) {
     text.includes("Disambiguation"),
     "Public identity surface must keep the historical SPM disambiguation",
   );
+  assert(
+    !text.includes("Polaris"),
+    "Current identity surface must not retain the retired Polaris name",
+  );
 }
+
+assert(
+  readme.includes("https://culva.dev/orbit-mark-light.webp?v=20261208.1"),
+  "README must reference the current logo revision",
+);
 
 // The retired V3.0.0 marker must not reappear anywhere in the public
 // surface, including the dated publication bundle.
@@ -73,10 +82,10 @@ assert(facts.schema_version === 1, "Unsupported facts schema");
 assert(facts.publisher.name === "Veridical Tech, Inc.", "Publisher mismatch");
 assert(facts.available_languages.length === 7, "Public language list mismatch");
 const brandEntities = facts.entities.filter((entity) => entity.name === "Culva");
-const productEntities = facts.entities.filter((entity) => entity.name === "Culva Polaris");
+const productEntities = facts.entities.filter((entity) => entity.name === "Culva Ledger");
 
 assert(brandEntities.length === 1, "Exactly one Culva brand entity is required");
-assert(productEntities.length === 1, "Exactly one Culva Polaris product entity is required");
+assert(productEntities.length === 1, "Exactly one Culva Ledger product entity is required");
 assert(
   brandEntities[0].type === "master_brand",
   "Culva must be the brand entity",
@@ -84,9 +93,13 @@ assert(
 assert(
   productEntities[0].type === "current_production_product" &&
     productEntities[0].product_of === "Culva" &&
-    productEntities[0].expanded_name === "Culva Polaris" &&
+    productEntities[0].expanded_name === "Culva Ledger" &&
     productEntities[0].short_form === "Culva",
-  "Culva Polaris must be the product of the Culva brand, with its own full name and the brand as short form",
+  "Culva Ledger must be the product of the Culva brand, with its own full name and the brand as short form",
+);
+assert(
+  !JSON.stringify(facts).includes("Polaris"),
+  "Facts surface must not retain the retired Polaris name",
 );
 assert(
   brandEntities[0].name !== productEntities[0].name,
@@ -114,16 +127,36 @@ for (const term of prohibited) {
 assert(!publicText.includes("SPM-Core"), "SPM-Core must remain outside this public surface");
 
 // The SPMOS-era identifiers must not come back; only the historical
-// SPM abbreviation may remain in the dated publication bundle.
+// SPM abbreviation may remain in the dated report bodies and citation.
 for (const retired of ["spmos.ai", "SPM_", "@spmos"]) {
   assert(!publicText.includes(retired), `Retired SPM identifier remains public: ${retired}`);
 }
 
+for (const file of requiredFiles.filter((candidate) => candidate.startsWith("locales/"))) {
+  const locale = await readFile(path.join(root, file), "utf8");
+  assert(!locale.includes("Polaris"), `${file} must not retain the retired Polaris name`);
+}
+
 const publicationRoot = path.join(root, "publications/2026-08-23");
 const englishReport = await readFile(path.join(publicationRoot, "technical-report-en.md"), "utf8");
+const chineseReport = await readFile(path.join(publicationRoot, "technical-report-zh-CN.md"), "utf8");
 const internationalKit = await readFile(path.join(publicationRoot, "media-kit.md"), "utf8");
 const chineseKit = await readFile(path.join(publicationRoot, "media-kit-zh-CN.md"), "utf8");
 const citation = await readFile(path.join(root, "CITATION.cff"), "utf8");
+
+// The dated report bodies keep their original text; a top note must map the
+// historical name to the current one.
+assert(
+  englishReport.includes("read SPM-Polaris as Culva Ledger"),
+  "English report must map the historical product name to Culva Ledger",
+);
+assert(
+  chineseReport.includes("下文中的 SPM-Polaris 即 Culva Ledger"),
+  "Chinese report must map the historical product name to Culva Ledger",
+);
+for (const kit of [internationalKit, chineseKit]) {
+  assert(!kit.includes("Polaris"), "Media kits must use the current product name");
+}
 
 for (const [label, text] of [
   ["English report", englishReport],

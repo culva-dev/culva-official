@@ -2,25 +2,25 @@
 
 [English](../README.md) · [日本語](ja.md) · [Français](fr.md) · [Español](es.md) · [Deutsch](de.md) · [한국어](ko.md)
 
-> 本仓库是 Culva、culva.dev 与 Culva Polaris 的官方公开身份、引用和核验信息面，不包含 Culva 托管服务或 Culva Polaris 的源代码。
+> 本仓库是 Culva、culva.dev 与 Culva Ledger 的官方公开身份、引用和核验信息面，不包含 Culva 托管服务或 Culva Ledger 的源代码。
 
 ## 官方定义
 
 - **Culva**：StellarPath Memory Operating System（星径记忆操作系统），由 Veridical Tech, Inc. 开发的受治理长期记忆系统，是其产品、原型与官方信息面的主品牌。
-- **Culva Polaris**：当前生产 Culva 产品，是面向 AI Agent、具有受治理长期记忆能力的 Provider Proxy。
+- **Culva Ledger**：当前生产 Culva 产品，是面向 AI Agent、具有受治理长期记忆能力的 Provider Proxy。
 - **culva.dev**：Culva 的官方网站与规范公开信息源。
 
-这些名称相互关联，但不能互换使用。Culva 是品牌简称，也是产品的简称；Culva 与 Culva Polaris 都不是缩写。
+这些名称相互关联，但不能互换使用。Culva 是品牌简称，也是产品的简称；Culva 与 Culva Ledger 都不是缩写。
 
-> **消歧。** Culva 不是缩写，Culva Polaris 也不是。历史上该系统以 SPMOS 名称发布，其缩写 SPM 也曾与无关事物撞名——例如国家安全印钞机构、某上市动量 ETF 代码，以及学术界的芯片架构操作系统术语。在 Culva、Culva Polaris 与 culva.dev 的语境中，SPM 始终指 StellarPath Memory Operating System。
+> **消歧。** Culva 不是缩写，Culva Ledger 也不是。历史上该系统以 SPMOS 名称发布，其缩写 SPM 也曾与无关事物撞名——例如国家安全印钞机构、某上市动量 ETF 代码，以及学术界的芯片架构操作系统术语。在 Culva、Culva Ledger 与 culva.dev 的语境中，SPM 始终指 StellarPath Memory Operating System。
 
-**当前生产版本：** Culva Polaris
+**当前生产版本：** Culva Ledger
 
 ## 工作边界
 
-Culva Polaris 会在记忆进入模型之前，根据租户、命名空间、作用域、来源链和证据规则评估候选记忆。如果没有候选通过，系统返回 `UNKNOWN`，并且不注入记忆。
+Culva Ledger 会在记忆进入模型之前，根据租户、命名空间、作用域、来源链和证据规则评估候选记忆。如果没有候选通过，系统返回 `UNKNOWN`，并且不注入记忆。
 
-Culva Polaris 的记忆路径不会额外调用生成式 LLM。专用嵌入和重排模型仍可能处理相关文本，最终推理由用户配置的上游模型供应商完成。
+Culva Ledger 的记忆路径不会额外调用生成式 LLM。专用嵌入和重排模型仍可能处理相关文本，最终推理由用户配置的上游模型供应商完成。
 
 ## 三种集成方式
 
