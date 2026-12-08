@@ -33,7 +33,7 @@
       "maturity": {
         "release": "1.1.0rc3",
         "channel": "release_candidate",
-        "self_hosted": "alpha",
+        "self_hosted": "release_candidate",
         "hosted": "private_alpha",
         "ga": false
       }
