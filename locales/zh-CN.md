@@ -7,14 +7,14 @@
 ## 官方定义
 
 - **Culva**：StellarPath Memory Operating System（星径记忆操作系统），由 Veridical Tech, Inc. 开发的受治理长期记忆系统，是其产品、原型与官方信息面的主品牌。
-- **Culva Ledger**：当前生产 Culva 产品，是面向 AI Agent、具有受治理长期记忆能力的 Provider Proxy。
+- **Culva Ledger**：Culva 产品：记忆、默认失败关闭的证据门、可移植证据包，以及会话与 agent 之间的交接。
 - **culva.dev**：Culva 的官方网站与规范公开信息源。
 
 这些名称相互关联，但不能互换使用。Culva 是品牌简称，也是产品的简称；Culva 与 Culva Ledger 都不是缩写。
 
 > **消歧。** Culva 不是缩写，Culva Ledger 也不是。历史上该系统以 SPMOS 名称发布，其缩写 SPM 也曾与无关事物撞名——例如国家安全印钞机构、某上市动量 ETF 代码，以及学术界的芯片架构操作系统术语。在 Culva、Culva Ledger 与 culva.dev 的语境中，SPM 始终指 StellarPath Memory Operating System。
 
-**当前生产版本：** Culva Ledger
+**当前版本：** Culva Ledger 1.1.0rc3，自托管候选版本。托管服务处于私有 alpha 阶段。
 
 ## 工作边界
 

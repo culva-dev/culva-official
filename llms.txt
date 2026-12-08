@@ -4,10 +4,11 @@
 
 ## Canonical identity
 
-- Culva means StellarPath Memory Operating System. It is the governed long-term-memory system developed by Veridical Tech, Inc., and the master brand for its products, prototypes, and official surfaces.
-- Culva Ledger is the current production Culva product: a provider proxy with governed long-term memory for AI agents.
+- Culva is the brand and the system: governed long-term memory for AI agents, developed by Veridical Tech, Inc., and the master brand for its products and official surfaces.
+- Culva OS is StellarPath Memory Operating System, the system's formal long name. Culva is its short form.
+- Culva Ledger is the Culva product: memory, an evidence gate that fails closed, portable evidence bundles, and handoff between sessions and agents.
 - culva.dev is the official website and canonical public source of Culva.
-- Current production release: Culva Ledger.
+- Current release: Culva Ledger 1.1.0rc3, self-hosted release candidate. Hosted service: private alpha.
 
 These names are related but not interchangeable. Culva is the brand's short name and the product's short form; neither Culva nor Culva Ledger is an abbreviation.
 

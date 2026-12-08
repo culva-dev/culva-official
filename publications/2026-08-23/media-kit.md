@@ -20,7 +20,7 @@ Official culva.dev account. Culva (StellarPath Memory Operating System) is the p
 
 ### YouTube channel description
 
-Culva is StellarPath Memory Operating System, the governed long-term memory product family for AI agents developed by Veridical Tech, Inc. Culva Ledger is the current production provider proxy. We publish first-party architecture, integration, evidence, benchmark-boundary, and release information.
+Culva is StellarPath Memory Operating System, the governed long-term memory product family for AI agents developed by Veridical Tech, Inc. Culva Ledger is the Culva product: memory, an evidence gate that fails closed, portable evidence bundles, and handoff between sessions and agents; the current release is a 1.1.0rc3 self-hosted release candidate. We publish first-party architecture, integration, evidence, benchmark-boundary, and release information.
 
 Official website: https://culva.dev/
 

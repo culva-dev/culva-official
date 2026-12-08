@@ -29,7 +29,14 @@
       "product_of": "Culva",
       "expanded_name": "Culva Ledger",
       "short_form": "Culva",
-      "definition": "The current production Culva product: a provider proxy with governed long-term memory for AI agents. Culva Ledger is the product's full name and is not an abbreviation."
+      "definition": "The Culva product: memory, an evidence gate that fails closed, portable evidence bundles, and handoff between sessions and agents. Culva Ledger is the product's full name and is not an abbreviation.",
+      "maturity": {
+        "release": "1.1.0rc3",
+        "channel": "release_candidate",
+        "self_hosted": "alpha",
+        "hosted": "private_alpha",
+        "ga": false
+      }
     },
     {
       "name": "culva.dev",

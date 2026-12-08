@@ -13,13 +13,14 @@
 
 | Entity | Canonical definition |
 |---|---|
-| **Culva** | The master brand for the products, prototypes, and official surfaces of Veridical Tech, Inc., and the name of its StellarPath Memory Operating System. |
-| **Culva Ledger** | The current production Culva product: a provider proxy with governed long-term memory for AI agents. |
+| **Culva** | The brand and the system: governed long-term memory for AI agents, developed by Veridical Tech, Inc., and the master brand for its products and official surfaces. |
+| **Culva OS** | StellarPath Memory Operating System, the system's formal long name. **Culva** is its short form. |
+| **Culva Ledger** | The Culva product: memory, an evidence gate that fails closed, portable evidence bundles, and handoff between sessions and agents. |
 | **culva.dev** | The official website and canonical public source of Culva. |
 
-These names are related but not interchangeable. Use **Culva** for the master brand, **Culva Ledger** for the current production product, and **culva.dev** for the official website. **Culva** is the brand's short name and the product's short form; neither Culva nor Culva Ledger is an abbreviation.
+These names are related but not interchangeable. Use **Culva** for the brand, **Culva Ledger** for the product, and **culva.dev** for the official website. **Culva** is the brand's short name and the product's short form; neither Culva nor Culva Ledger is an abbreviation.
 
-**Current production release:** Culva Ledger
+**Current release:** Culva Ledger `1.1.0rc3`, self-hosted release candidate. The hosted service is in private alpha; nothing here is general availability.
 
 > **Disambiguation.** Culva is not an abbreviation, and Culva Ledger is not one either. Historically the system was published as SPMOS, whose abbreviation SPM also denotes unrelated things — a national security printing organization, a listed momentum ETF ticker, and an academic chip-architecture operating system. In Culva, Culva Ledger, and culva.dev contexts, SPM always meant StellarPath Memory Operating System.
 

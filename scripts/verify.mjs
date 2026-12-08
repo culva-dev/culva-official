@@ -70,6 +70,7 @@ assert(
   readme.includes("https://culva.dev/orbit-mark-light.webp?v=20261208.1"),
   "README must reference the current logo revision",
 );
+assert(readme.includes("release candidate"), "README must state the current release maturity");
 
 // The retired V3.0.0 marker must not reappear anywhere in the public
 // surface, including the dated publication bundle.
@@ -109,6 +110,7 @@ assert(
   productEntities[0].version === undefined,
   "Current product must not carry a retired version marker",
 );
+assert(productEntities[0].maturity?.ga === false, "Current product must not be presented as GA");
 assert(
   facts.disambiguation?.term === "Culva" && facts.disambiguation?.expansion === "StellarPath Memory Operating System",
   "Facts file must carry the Culva disambiguation record",

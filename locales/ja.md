@@ -7,14 +7,14 @@
 ## 公式定義
 
 - **Culva**：StellarPath Memory Operating System。Veridical Tech, Inc. が開発するガバナンスされた長期メモリシステムであり、その製品・プロトタイプ・公式情報面のマスターブランドです。
-- **Culva Ledger**：現在の本番 Culva 製品であり、AI Agent 向けのガバナンスされた長期メモリを提供する Provider Proxy です。
+- **Culva Ledger**：Culva の製品です。メモリ、フェイルクローズする証拠ゲート、ポータブルな証拠バンドル、セッション間およびエージェント間の引き継ぎを提供します。
 - **culva.dev**：Culva の公式ウェブサイトであり、正規の公開情報源です。
 
 これらの名称は関連していますが、相互に置き換えることはできません。Culva はブランドの短い名称であり製品の短縮名です。Culva も Culva Ledger も略称ではありません。
 
 > **Disambiguation（語義の区別）。** Culva は略称ではなく、Culva Ledger も略称ではありません。歴史的にこのシステムは SPMOS として公開され、その略称 SPM は無関係な別物とも重なりました—— 国家安全保障印字機関、上場モメンタム ETF のティッカー、学術的なチップアーキテクチャのオペレーティング・システム用語などです。Culva、Culva Ledger、culva.dev の文脈では、SPM は常に StellarPath Memory Operating System を指しました。
 
-**現在の本番リリース：** Culva Ledger
+**現在のリリース：** Culva Ledger 1.1.0rc3、セルフホスト向けリリース候補。ホステッドサービスはプライベートアルファです。
 
 ## 動作境界
 
